@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "unit": "P04-U02",
+  "status": "INPUT-HOLD",
+  "image_generation": {
+    "tool": "built-in image_gen",
+    "prompt_file": "start-frame-prompt.txt",
+    "reference": "../v001/assets/05-start-state.png",
+    "cell_id": "g4:188",
+    "state": "local waiting executor terminated after extended no-result wait; upstream state unknown",
+    "returned_outputs": 0,
+    "cost": "unknown"
+  },
+  "video": {
+    "submitted": false,
+    "task_id": null,
+    "planned_duration": 10,
+    "quote_credits": 60,
+    "quote_is_charge_receipt": false,
+    "reason_not_submitted": "pre-hurt input acting correction did not return; old pose retained as historical only"
+  },
+  "ready": ["exact dialogue and environment sound draft in v001", "10s guarded CLI wrapper", "review criteria", "real-time quote"],
+  "remaining": ["corrected pre-hurt starting pose", "rebuild six-image pack and visual input review", "single authorized video submission", "user review of delivered original"]
+}
