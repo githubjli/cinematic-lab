@@ -1,0 +1,95 @@
+[
+  {
+    "path": "assets\\BG01-RIVER-CLEAN-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-981f0337-e0ab-4580-9023-b6006292769f.png",
+    "sha256": "b195c36a71731f1eab5a51044562cd076e69d7a84e522c35b1c13b0ca1e53180",
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "alpha_extrema": null,
+    "role": "empty river environment",
+    "visual_review": "assistant preview inspection, user acceptance pending"
+  },
+  {
+    "path": "assets\\BG02-RIDGE-CLEAN-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-2f0fd4d0-fdbd-4cda-909d-bd255e38f7b2.png",
+    "sha256": "c5f168f8a47c77697d73efea934119741e355cfd6af4b1767c94ffac1faf9cba",
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "alpha_extrema": null,
+    "role": "empty low camera ridge",
+    "visual_review": "assistant preview inspection, user acceptance pending"
+  },
+  {
+    "path": "assets\\BG03-FIELDS-CLEAN-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-67b8a48d-c4a6-4401-9c1a-f2fdd3296351.png",
+    "sha256": "8ec6d174eda32b1c77a0f1d23bfa5ee470fcb6571e9d936c3e2c0e9204aa2b03",
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "alpha_extrema": null,
+    "role": "empty harvested fields",
+    "visual_review": "assistant preview inspection, user acceptance pending"
+  },
+  {
+    "path": "assets\\CH01-COMMA-SINGLE-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-0585c0f5-c0dd-47c8-934c-6178631deb93.png",
+    "sha256": "d210162553550b52b1bf32fdf45730bb30389ed1eba7094191e5b23ff508f4e8",
+    "size": [
+      1312,
+      1199
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "role": "single cat alpha candidate; inspect fur edge before compositing",
+    "visual_review": "assistant preview inspection, user acceptance pending"
+  },
+  {
+    "path": "assets\\CH02-VILLAGER-SINGLE-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-0289d39b-42a9-4cbd-bd09-7be1eaf34933.png",
+    "sha256": "08c2e1385139a177938ef8c9a63e24357e473e0e76db819a78c17607cca8dc46",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "role": "single villager on studio gradient; NOT approved clean cutout",
+    "visual_review": "assistant preview inspection, user acceptance pending"
+  },
+  {
+    "path": "assets\\CH02-VILLAGER-SINGLE-C002.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-33134f65-fe44-4cee-bc26-bb9eb839c1ef.png",
+    "sha256": "0192b49ef6e19c8c6cdfaf1035d2c07c809adeb349a0b55af2fe6e266dc4b408",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "role": "background removal retry; gradient remains; identity reference only, NOT clean cutout",
+    "visual_review": "assistant preview inspection, user acceptance pending"
+  },
+  {
+    "path": "assets\\BG04-COURTYARD-REUSED.png",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-intro-v002\\assets\\03-courtyard.png",
+    "sha256": "2d79373327930d02d7b5c72a06dda900b2fe5023b44777245b7a0bf0c66247d4",
+    "role": "reused empty courtyard, preserve approved HT03 video image; not newly generated"
+  }
+]
