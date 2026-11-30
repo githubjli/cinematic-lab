@@ -72,3 +72,5 @@
 2026-11-30增量：[Krita实测与工具选型v013](docs/tool-selection-addendum-v013.md)、[小满V010第一集分镜候选](projects/xiaoman-ep001-storyboard/v001/BRIEF.md)、[源稿锁定至分层看板方法PM-SB001](knowledge/production-methods/PM-SB001/method-card.md)。候选、技术通过与导演通过分别记录；媒体保留本地。
 
 2026-11-30新增[案例034：《妖怪衙门》第二集分镜与可重建流程](analysis/034/v001/README.md)，以及[PM-034：信息差、反应镜与照料动作链](knowledge/production-methods/PM-034/method-card.md)。原片及12格技巧看板保留本地；作者工具、提示词提交及实际制作顺序未知。
+
+小满分镜当前修订入口：[v002：38镜合同、反应链与道具状态](projects/xiaoman-ep001-storyboard/v002/README.md)。纸上176秒未锁定，v001保留；合同修订不代表38镜图像或动画已通过。

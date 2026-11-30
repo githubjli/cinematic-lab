@@ -1,0 +1,11 @@
+{
+  "source": "../v001/source/shot-contracts-v001.json",
+  "source_sha256": "e6db5e5d7ea9d8e9206e987069a7e524b67dfa87af6934ba986b260083e9ac33",
+  "new_shots": 38,
+  "planned_seconds": 176,
+  "old_shots": 25,
+  "old_planned_seconds": 160,
+  "locked": false,
+  "scope": "cinematic-lab standalone candidate; no sibling changes",
+  "all_new_drawings_complete": false
+}

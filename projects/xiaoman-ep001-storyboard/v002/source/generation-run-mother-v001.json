@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-30",
+  "mode": "built-in image_gen",
+  "prompt_file": "generation-prompt-mother-v001.json",
+  "cell": "g4:96",
+  "state": "No result received during extended wait; local executor terminated; upstream state unknown",
+  "outputs_received": 0,
+  "model_internal_version": "unknown",
+  "seed": "unknown",
+  "cost": "unknown",
+  "adoption": "No generated key poses adopted. Contract revision complete; full visual redraw pending."
+}

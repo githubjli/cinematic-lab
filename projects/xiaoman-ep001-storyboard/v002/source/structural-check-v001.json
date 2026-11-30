@@ -1,0 +1,55 @@
+{
+  "scope": "structural and dialogue presence only; visual/motion/audio approval not implied",
+  "shot_count": 38,
+  "planned_seconds": 176,
+  "timeline_contiguous": true,
+  "source_dialogue_presence": [
+    "你也看上了",
+    "明早九点",
+    "我到了",
+    "会改衣服",
+    "先来试",
+    "找到地方了",
+    "订好了",
+    "明早有活",
+    "人家写的干什么",
+    "衣服上的活",
+    "那人又来了",
+    "来收剩下的布",
+    "这还没动过呢",
+    "先搬下来",
+    "这价也卖",
+    "怎么没声了",
+    "那匹没动过的",
+    "留着干什么",
+    "等我做成衣服",
+    "先把你自己安顿好",
+    "知道了",
+    "屋里漏水",
+    "我到门口了",
+    "真对不住"
+  ],
+  "images_adopted": 0,
+  "generation_mode": "built-in image_gen",
+  "generation_inputs": [
+    {
+      "order": 1,
+      "path": "C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-ep001-storyboard/v001/references/XM-ID.png",
+      "sha256": "43445c042c3608323c78c94ab175b61f7de57b046497234c637c4ab049452fce"
+    },
+    {
+      "order": 2,
+      "path": "C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-ep001-storyboard/v001/references/MOTHER-ONLY.png",
+      "sha256": "6719aa6f75295d0c43651ca863a091b409843ab1f8dbd1b9cedeefdd1e3f01e5"
+    },
+    {
+      "order": 3,
+      "path": "C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-ep001-storyboard/v001/references/BUYER-ONLY.png",
+      "sha256": "333d459e53a60804e9246b638bfbc492dd5ecc4e146e275f6950470c73f7bc07"
+    }
+  ],
+  "prompt_sha256": "17e7ae6d6c9398349a3823e0a79f315309b455268efd0e7e79d308021c730588",
+  "model_internal_version": "unknown",
+  "seed": "unknown",
+  "cost": "unknown"
+}
