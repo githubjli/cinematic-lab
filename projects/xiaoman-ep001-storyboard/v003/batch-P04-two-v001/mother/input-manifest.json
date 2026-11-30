@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "unit": "mother",
+  "authorization": "user explicitly requested local preparation and two Vidu submissions",
+  "image_generation": {
+    "tool": "built-in image_gen",
+    "prompt_file": "image-prompt.txt",
+    "original": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-de1b6c66-7592-4636-b042-43f508b83e38.png",
+    "sha256": "d1cdfaf43d965c6b1ba7ed29be6b0d1f44c632cca83e79e7c4eb1681dad02556",
+    "model": "unknown",
+    "seed": "unknown",
+    "cost": "unknown",
+    "ordered_references": [
+      {
+        "order": 1,
+        "path": "projects\\xiaoman-ep001-storyboard\\v002\\segments\\P04\\v001\\assets\\05-start-state.png",
+        "sha256": "029200361cc3c9f53c85cf2de38914d8fb298e0a757845b686464e03f823a5c1"
+      }
+    ]
+  },
+  "upload_order": [
+    {
+      "order": 1,
+      "path": "transport\\01-scene.jpg",
+      "sha256": "c8ad9d891d02a4860b2ddf16ab7ce97eb11c8346391bd1c24e64b79f384ce058",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "order": 2,
+      "path": "transport\\02-xiaoman.jpg",
+      "sha256": "e2c122c282cb7faeaf4ec9256281525fc24e19e574e44a5a81b03f5869842f98",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 3,
+      "path": "transport\\03-mother.jpg",
+      "sha256": "abde2479c514ffcea2fe742db7bcaad54f89ca8b2854311b386ebf38154e99e0",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 4,
+      "path": "transport\\04-prop-state.jpg",
+      "sha256": "2bb2215223f063c9cee0e18a129b79ee08102d7db3b924512fa030a739a555a6",
+      "dimensions": [
+        1700,
+        740
+      ]
+    },
+    {
+      "order": 5,
+      "path": "transport\\05-support-only.jpg",
+      "sha256": "b038f92befe64fa96ce1657846f0406af28a0235baf70bf4d5c57b3023dd74b3",
+      "dimensions": [
+        1672,
+        465
+      ]
+    },
+    {
+      "order": 6,
+      "path": "transport\\06-blocking.jpg",
+      "sha256": "c109f0fb3df9a2d63153e0c95655852e6710d41e680a884331da52d8b238bf27",
+      "dimensions": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "prompt_sha256": "7c64ecd8102325edb06f8c397032ae8c68dde2ed8c7ba5d23e588c9029ce9b78",
+  "transport_derivation": {
+    "reason": "two verified pre-task PNG put_image504 failures",
+    "operation": "RGB JPEG quality94 subsampling0, same dimensions, no crop/layout/content edit",
+    "source_preserved": true,
+    "pairs": [
+      {
+        "source": "assets\\01-scene.png",
+        "source_sha256": "01841087aaa45a6810d6dc84576305047e97afd5e67dd1300e2fb7d5014ed3de",
+        "submitted": "transport\\01-scene.jpg",
+        "submitted_sha256": "c8ad9d891d02a4860b2ddf16ab7ce97eb11c8346391bd1c24e64b79f384ce058",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "bytes": 547339
+      },
+      {
+        "source": "assets\\02-xiaoman.png",
+        "source_sha256": "ca0d8ee5dfdc4d7cd9d17f0494b62d69942d9996687efb3c7a41fb06c260c3e8",
+        "submitted": "transport\\02-xiaoman.jpg",
+        "submitted_sha256": "e2c122c282cb7faeaf4ec9256281525fc24e19e574e44a5a81b03f5869842f98",
+        "dimensions": [
+          1600,
+          1200
+        ],
+        "bytes": 319738
+      },
+      {
+        "source": "assets\\03-mother.png",
+        "source_sha256": "8bdf89bea0f51d5e8311fca86695758739583dea7da0f466f2f7ab82b2fbc004",
+        "submitted": "transport\\03-mother.jpg",
+        "submitted_sha256": "abde2479c514ffcea2fe742db7bcaad54f89ca8b2854311b386ebf38154e99e0",
+        "dimensions": [
+          1600,
+          1200
+        ],
+        "bytes": 317189
+      },
+      {
+        "source": "assets\\04-prop-state.png",
+        "source_sha256": "4b932abd945f46fd0fbe4aaf55dc15690e9f5dc6a1ae41fd23b71ab32d9153a9",
+        "submitted": "transport\\04-prop-state.jpg",
+        "submitted_sha256": "2bb2215223f063c9cee0e18a129b79ee08102d7db3b924512fa030a739a555a6",
+        "dimensions": [
+          1700,
+          740
+        ],
+        "bytes": 289792
+      },
+      {
+        "source": "assets\\05-support-only.png",
+        "source_sha256": "1a7e5eb8a87659ec3a3d34cb5a36887afd16c8a5f40c9fec70ae4eafca07a1e5",
+        "submitted": "transport\\05-support-only.jpg",
+        "submitted_sha256": "b038f92befe64fa96ce1657846f0406af28a0235baf70bf4d5c57b3023dd74b3",
+        "dimensions": [
+          1672,
+          465
+        ],
+        "bytes": 276525
+      },
+      {
+        "source": "assets\\06-blocking.png",
+        "source_sha256": "4862f1b1fa4d20eca1488836f73af12e6156319f11cccb4ec28fc1b8b1fb47bd",
+        "submitted": "transport\\06-blocking.jpg",
+        "submitted_sha256": "c109f0fb3df9a2d63153e0c95655852e6710d41e680a884331da52d8b238bf27",
+        "dimensions": [
+          1600,
+          900
+        ],
+        "bytes": 104418
+      }
+    ]
+  }
+}

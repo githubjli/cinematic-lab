@@ -1,0 +1,15 @@
+{
+  "status": "GO for one test; not final art approval",
+  "checks": [
+    "neutral identity cards primary for facial acting",
+    "new full-frame facial acting still too sad: excluded from uploaded support crop",
+    "prop support crops show distinct A/B",
+    "scene/current costumes consistent",
+    "one question then mother reply; pre-hurt state explicit"
+  ],
+  "limits": [
+    "waist-up costumes only",
+    "support-only crop is not full composed initial frame",
+    "precise dialogue and human acting require user review"
+  ]
+}

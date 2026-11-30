@@ -1,0 +1,36 @@
+{
+  "cli_version": "0.2.42",
+  "authorization": "用户明确要求本地准备后提交两段；本条mother仅一次；无自动重试",
+  "request": [
+    "--type",
+    "character2video",
+    "--model-version",
+    "3.2",
+    "--duration",
+    "10",
+    "--resolution",
+    "1080p",
+    "--aspect-ratio",
+    "16:9",
+    "--transition",
+    "pro",
+    "--with-audio",
+    "--sample-count",
+    "1",
+    "--schedule-mode",
+    "normal",
+    "--codec",
+    "h265"
+  ],
+  "quote_credits": 60,
+  "task_id": null,
+  "state": null,
+  "ok": false,
+  "exit_code": 1,
+  "error": {
+    "http_status": 504,
+    "message": "PUT failed: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\r\n<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<h1>504 Gateway Time-out</h1>\r\n<p>The gateway did not receive a timely response fr",
+    "step": "put_image",
+    "type": "http_error"
+  }
+}
