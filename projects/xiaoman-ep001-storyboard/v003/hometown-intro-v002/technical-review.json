@@ -2,25 +2,58 @@
   {
     "shot": "HT01",
     "task_id": "3574920829537033",
-    "state": "processing",
+    "state": "success",
     "quote_credits": 60,
     "director_review": "pending user review",
-    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice"
+    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice",
+    "file": "HT01\\results\\3574920829537033_0.mp4",
+    "sha256": "1f8a9c56963e6a246126bea2e10ad1f66606b9e0f4e91c9ee6fb110ffed9dea5",
+    "seconds": 10.041667,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": "24/1",
+    "audio_tracks": 1,
+    "decode_exit": 0,
+    "decode_errors": ""
   },
   {
     "shot": "HT02",
     "task_id": "3574921000992996",
-    "state": "processing",
+    "state": "success",
     "quote_credits": 60,
     "director_review": "pending user review",
-    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice"
+    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice",
+    "file": "HT02\\results\\3574921000992996_0.mp4",
+    "sha256": "a2c2a30b4e2567a264408dd6b109f8f55ae6453f64f64de6833f5b95fb439efb",
+    "seconds": 10.041667,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": "24/1",
+    "audio_tracks": 1,
+    "decode_exit": 0,
+    "decode_errors": ""
   },
   {
     "shot": "HT03",
     "task_id": "3574922610724869",
-    "state": "processing",
+    "state": "success",
     "quote_credits": 60,
     "director_review": "pending user review",
-    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice"
+    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice",
+    "file": "HT03\\results\\3574922610724869_0.mp4",
+    "sha256": "d2c7971bc70ebbb9daee92d3a0cb1990bd4109a806303b7244a35f90cba9a20b",
+    "seconds": 10.041667,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": "24/1",
+    "audio_tracks": 1,
+    "decode_exit": 0,
+    "decode_errors": ""
   }
 ]
