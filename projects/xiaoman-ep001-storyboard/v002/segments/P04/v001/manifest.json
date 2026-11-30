@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-30",
+  "segment": "P04",
+  "unit": "U02 proposed",
+  "state": "local prepared, not submitted",
+  "reuse_sources": [
+    {
+      "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v003\\assets\\01-scene.png",
+      "local": "01-scene.png"
+    },
+    {
+      "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v003\\assets\\02-xiaoman.png",
+      "local": "02-xiaoman.png"
+    },
+    {
+      "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v003\\assets\\03-mother.png",
+      "local": "03-mother.png"
+    },
+    {
+      "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v003\\assets\\04-start-state.png",
+      "local": "05-start-state.png"
+    }
+  ],
+  "upload_order": [
+    {
+      "order": 1,
+      "path": "assets\\01-scene.png",
+      "sha256": "01841087aaa45a6810d6dc84576305047e97afd5e67dd1300e2fb7d5014ed3de",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "order": 2,
+      "path": "assets\\02-xiaoman.png",
+      "sha256": "ca0d8ee5dfdc4d7cd9d17f0494b62d69942d9996687efb3c7a41fb06c260c3e8",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 3,
+      "path": "assets\\03-mother.png",
+      "sha256": "8bdf89bea0f51d5e8311fca86695758739583dea7da0f466f2f7ab82b2fbc004",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 4,
+      "path": "assets\\04-prop-state.png",
+      "sha256": "21021397c35c419aa9cf9eab2a9f62b7fc482ccc8dcd38bbaa0dd43a762d0cec",
+      "dimensions": [
+        1920,
+        720
+      ]
+    },
+    {
+      "order": 5,
+      "path": "assets\\05-start-state.png",
+      "sha256": "029200361cc3c9f53c85cf2de38914d8fb298e0a757845b686464e03f823a5c1",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "order": 6,
+      "path": "assets\\06-U02-framing.png",
+      "sha256": "8e7dad5e3cdb793dbf7806314817fcf905c9844677754ca6bb0284bd187b3433",
+      "dimensions": [
+        1920,
+        720
+      ]
+    }
+  ],
+  "transforms": "source copies and source frame crops/layout only; no new acting or pixels generated",
+  "missing": [
+    "full flashback wardrobe/back cards",
+    "U01 buyer blocking",
+    "neutral pre-hurt emotional starting pose",
+    "final read timing and quote"
+  ]
+}
