@@ -1,0 +1,26 @@
+[
+  {
+    "shot": "HT01",
+    "task_id": "3574920829537033",
+    "state": "processing",
+    "quote_credits": 60,
+    "director_review": "pending user review",
+    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice"
+  },
+  {
+    "shot": "HT02",
+    "task_id": "3574921000992996",
+    "state": "processing",
+    "quote_credits": 60,
+    "director_review": "pending user review",
+    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice"
+  },
+  {
+    "shot": "HT03",
+    "task_id": "3574922610724869",
+    "state": "processing",
+    "quote_credits": 60,
+    "director_review": "pending user review",
+    "audio_content_review": "not listened; metadata alone does not verify lyrics/voice"
+  }
+]

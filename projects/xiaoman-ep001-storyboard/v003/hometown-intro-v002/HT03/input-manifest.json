@@ -1,0 +1,24 @@
+{
+  "upload_order": [
+    {
+      "order": 1,
+      "path": "../assets\\03-courtyard.jpg",
+      "sha256": "f68709934efc95f40c3163fdf7a65a81bd8d8015d9a295a12929ef0050804970"
+    },
+    {
+      "order": 2,
+      "path": "../assets\\05-basket-interior.jpg",
+      "sha256": "f892df9c72f6750aebe25523a61f5dda94c5e18fcfe0064c04ce42c83364ec9a"
+    },
+    {
+      "order": 3,
+      "path": "../assets\\04-cat-id.jpg",
+      "sha256": "c7d4be24c4e952ff028ca9d0015c8a2feac9f7d79de33df53ab203f820a93221"
+    },
+    {
+      "order": 4,
+      "path": "../assets\\06-workshop.jpg",
+      "sha256": "c8ad9d891d02a4860b2ddf16ab7ce97eb11c8346391bd1c24e64b79f384ce058"
+    }
+  ]
+}

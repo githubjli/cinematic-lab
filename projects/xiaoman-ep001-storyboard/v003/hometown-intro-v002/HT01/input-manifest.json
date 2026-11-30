@@ -1,0 +1,14 @@
+{
+  "upload_order": [
+    {
+      "order": 1,
+      "path": "../assets\\01-river-cat.jpg",
+      "sha256": "32fb0d0472da1c5c74e42c44133058a1900113b8522fa38fb237b25583707889"
+    },
+    {
+      "order": 2,
+      "path": "../assets\\04-cat-id.jpg",
+      "sha256": "c7d4be24c4e952ff028ca9d0015c8a2feac9f7d79de33df53ab203f820a93221"
+    }
+  ]
+}
