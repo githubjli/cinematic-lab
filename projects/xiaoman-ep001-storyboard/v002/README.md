@@ -42,3 +42,7 @@ Vidu执行候选：[参考包与10–15秒生成段规范](VIDU-REFERENCE-PACK-v
 12秒测试当前素材入口：[vidu-mother-12s-v002](tests/vidu-mother-12s-v002/README.md)。用户指定场景C002与NEW-CAST-C001最左列母亲；原C004包v001标HOLD保留。当前只更新本地包，仍暂停提交。
 
 场景方向后续修订：用户要求只取原C002结构，以指令重新生成电影场景。[SC02-cinematic-v001](scenes/SC02-cinematic-v001/README.md)保留两张新候选，推荐先审纯文字重建的SC02-CINEMATIC-C002；未用户定稿、未替换Vidu参考包。
+
+用户随后认可场景并要求继续，已恢复单条测试：[vidu-mother-12s-v003](tests/vidu-mother-12s-v003/README.md)。新电影场景与用户指定母亲来源用于本次测试；新绘同框起始状态及六图输入均留哈希。唯一任务3574781845097682，报价72积分，不自动重试；旧包的HOLD作为历史保留，不当本次仍未提交。
+
+测试已完成并下载：[结果审查](tests/vidu-mother-12s-v003/REVIEW.md)、[下一轮拆段方案](tests/vidu-mother-12s-v003/NEXT-PASS.md)。原片实际1080p/24fps/12.041667秒、含音轨；采样中剪辑时序偏离四镜计划，暂存候选，完整听审和导演采用未过。未新增第二次付费视频生成。

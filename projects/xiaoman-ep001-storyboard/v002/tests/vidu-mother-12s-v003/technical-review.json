@@ -1,0 +1,25 @@
+{
+  "output": "results\\3574781845097682_0.mp4",
+  "sha256": "40b663429945947284419723f4046d9682785616acac9ac80e3023c956955179",
+  "duration_s": "12.041667",
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "24/1",
+    "nb_frames": "289"
+  },
+  "audio_streams": 1,
+  "audio_stats": {
+    "mean_volume": "-34.0 dB",
+    "max_volume": "-4.8 dB"
+  },
+  "decode_exit_code": 0,
+  "requested": {
+    "duration_s": 12,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "audio": true
+  },
+  "frame_review": "4fps samples, not continuous motion or dialogue listening approval"
+}

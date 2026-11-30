@@ -1,0 +1,20 @@
+{
+  "scope": "manual still-image input review only",
+  "status": "GO for ONE candidate test, not final-art acceptance",
+  "checked": [
+    "new scene chosen after user approval to continue",
+    "mother left / XM right",
+    "two visible people only",
+    "XM two hands support blue-red A",
+    "mother right palm contacts separate light B on table",
+    "no duplicate blue-red A on table",
+    "window/sewing/cabinet/scale relationships recognizable"
+  ],
+  "unverified": [
+    "dynamic holding/contact",
+    "voice/phoneme sync",
+    "full reverse-shot spatial consistency",
+    "strict anatomical mole-side identity"
+  ],
+  "prompt_sha256": "9b1ddafe4ddde45acaab0572f7caee6b0b558a516045fc31a8b9d6ef1105d389"
+}

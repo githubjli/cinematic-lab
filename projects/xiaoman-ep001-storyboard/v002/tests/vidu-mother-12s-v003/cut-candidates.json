@@ -1,0 +1,10 @@
+{
+  "threshold": 0.18,
+  "candidate_seconds": [
+    1.583333,
+    4.416667,
+    6.958333,
+    9.291667
+  ],
+  "claim": "scene-change candidates, checked against sampling; not automatically certified shot boundaries"
+}

@@ -1,0 +1,36 @@
+{
+  "cli_version": "0.2.42",
+  "authorization": "用户先要求12秒方案测试，纠正素材后说不错继续，恢复一次测试",
+  "request": [
+    "--type",
+    "character2video",
+    "--model-version",
+    "3.2",
+    "--duration",
+    "12",
+    "--resolution",
+    "1080p",
+    "--aspect-ratio",
+    "16:9",
+    "--transition",
+    "pro",
+    "--with-audio",
+    "--sample-count",
+    "1",
+    "--schedule-mode",
+    "normal",
+    "--codec",
+    "h265"
+  ],
+  "quote_credits": 72,
+  "task_id": "3574781845097682",
+  "state": null,
+  "ok": true,
+  "exit_code": 0,
+  "latest_state": "success",
+  "latest_ok": true,
+  "wait_note": "local wait timeout; upstream continues; do not resubmit",
+  "downloaded_files": [
+    "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v003\\results\\3574781845097682_0.mp4"
+  ]
+}

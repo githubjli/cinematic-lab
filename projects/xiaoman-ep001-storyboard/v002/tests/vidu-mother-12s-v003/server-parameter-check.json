@@ -1,0 +1,75 @@
+{
+  "task_id": "3574781845097682",
+  "observed_state": "success",
+  "requested_audio": true,
+  "input_audio": false,
+  "settings": {
+    "aspect_ratio": "16:9",
+    "biz_scene": "unspecified",
+    "codec": "h265",
+    "duration": 12,
+    "frame_durations": [],
+    "gif_preset": "",
+    "grid_count": 0,
+    "image_count": 0,
+    "is_locked": false,
+    "lip_sync": false,
+    "model": "vidu",
+    "model_version": "3.2",
+    "movement_amplitude": "auto",
+    "output_format": "",
+    "resolution": "1080p",
+    "retain_original_audio": false,
+    "sample_count": 1,
+    "schedule_mode": "normal",
+    "speed": 0,
+    "style": "",
+    "subtitle_enable": false,
+    "transition": "pro",
+    "use_trial": false,
+    "use_video_background": false,
+    "voice_id": "",
+    "voice_lang": "",
+    "volume": 0,
+    "with_audio": false
+  },
+  "input_slots": [
+    {
+      "order": 1,
+      "type": "text",
+      "name": ""
+    },
+    {
+      "order": 2,
+      "type": "image",
+      "name": ""
+    },
+    {
+      "order": 3,
+      "type": "image",
+      "name": ""
+    },
+    {
+      "order": 4,
+      "type": "image",
+      "name": ""
+    },
+    {
+      "order": 5,
+      "type": "image",
+      "name": ""
+    },
+    {
+      "order": 6,
+      "type": "image",
+      "name": ""
+    },
+    {
+      "order": 7,
+      "type": "image",
+      "name": ""
+    }
+  ],
+  "cause_of_audio_discrepancy": "unknown; delivered media must be checked",
+  "server_prompt_sha256": "8d823710e45666b40f99e1888308f6594d46b08492f6379104e7a237f0d59f32"
+}

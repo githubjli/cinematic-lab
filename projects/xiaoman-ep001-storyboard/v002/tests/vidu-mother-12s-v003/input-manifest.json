@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-30",
+  "start_frame_generation": {
+    "tool": "built-in image_gen",
+    "prompt": "start-frame-prompt.txt",
+    "ordered_references": [
+      "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\scenes\\SC02-cinematic-v001\\SC02-CINEMATIC-C002.png",
+      "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v002\\assets\\02-xiaoman.png",
+      "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v002\\assets\\03-mother.png"
+    ],
+    "output_original": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-ae23ff12-b3d2-4866-b264-f8ddde39f849.png",
+    "sha256": "029200361cc3c9f53c85cf2de38914d8fb298e0a757845b686464e03f823a5c1",
+    "seed": "unknown",
+    "model_internal_version": "unknown",
+    "cost": "unknown"
+  },
+  "upload_order": [
+    {
+      "order": 1,
+      "path": "assets\\01-scene.png",
+      "sha256": "01841087aaa45a6810d6dc84576305047e97afd5e67dd1300e2fb7d5014ed3de",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "order": 2,
+      "path": "assets\\02-xiaoman.png",
+      "sha256": "ca0d8ee5dfdc4d7cd9d17f0494b62d69942d9996687efb3c7a41fb06c260c3e8",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 3,
+      "path": "assets\\03-mother.png",
+      "sha256": "8bdf89bea0f51d5e8311fca86695758739583dea7da0f466f2f7ab82b2fbc004",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 4,
+      "path": "assets\\04-start-state.png",
+      "sha256": "029200361cc3c9f53c85cf2de38914d8fb298e0a757845b686464e03f823a5c1",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "order": 5,
+      "path": "assets\\05-fabric-A.png",
+      "sha256": "79444b6be875544a79d40ba92aa407570822bb313ada93940272cc7ed055776c",
+      "dimensions": [
+        669,
+        240
+      ]
+    },
+    {
+      "order": 6,
+      "path": "assets\\06-shot-guide.png",
+      "sha256": "96580f9c2728abc1764bfc9b37e0587dd7b98c572db759012c16b3457c401e06",
+      "dimensions": [
+        2000,
+        1290
+      ]
+    }
+  ],
+  "limitations": [
+    "start-state is reference conditioning, not hard first-frame mode",
+    "shot guide uses initial-state crops, not new emotional end poses",
+    "flashback full costume not locked; upper-body visible reference",
+    "generated voice is test candidate, not approved XM-A continuity",
+    "anatomical mole side and hand details require output review"
+  ]
+}

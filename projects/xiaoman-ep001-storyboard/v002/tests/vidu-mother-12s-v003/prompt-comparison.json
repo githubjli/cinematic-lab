@@ -1,0 +1,58 @@
+{
+  "local_chars": 1022,
+  "server_chars": 1030,
+  "local_sha256": "aa30c5aaf902dd3dd8fa20ddef60701ab35d6d3d27613a9a1135cdbf2373fd99",
+  "server_sha256": "8d823710e45666b40f99e1888308f6594d46b08492f6379104e7a237f0d59f32",
+  "diff": [
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    },
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    },
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    },
+    {
+      "op": "replace",
+      "local": "“",
+      "remote": "`"
+    },
+    {
+      "op": "replace",
+      "local": "”",
+      "remote": "`"
+    },
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    },
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    },
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    },
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    },
+    {
+      "op": "insert",
+      "local": "",
+      "remote": "\r"
+    }
+  ]
+}
