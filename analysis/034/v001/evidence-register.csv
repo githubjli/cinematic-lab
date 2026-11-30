@@ -1,0 +1,9 @@
+id,time_s,claim,type,boundary
+E01,0-332.834,视频下方标有102个镜头及时间与说明,visible,未独立确认102个剪辑切点或生成次数
+E02,71-92,鱼缸与孩子和鱼妖反应交替出现,visible-sampled,非连续运动认证
+E03,203-217,递茶及接过和后续反应分镜,visible-sampled,不证明持握接触无穿模
+E04,250-289,盖被漏水接水与安睡构成照料段,visible-sampled,未听审音乐音效
+E05,310-318,名册圈记和三个月前就圈上了字幕,visible-subtitle,圈记的完整制度和祖辈结局需全剧确认
+E06,whole,作者用AI或三维的具体制作链,unknown,无工程模型调用及原始提示证据
+E07,whole,按参考母版关键帧单镜生成后剪辑的可重建路线,research-proposal,不是作者实际流程
+E08,whole,拆接触镜可降低复杂生成约束,research-hypothesis,需本地同条件对照验证
