@@ -24,6 +24,7 @@ projects/jenailv-promo-pilot/outputs/
 *.dll
 *.zip
 __pycache__/
+.tts-cache/
 node_modules/
 .venv/
 .env

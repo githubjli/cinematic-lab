@@ -1,0 +1,38 @@
+[
+  {
+    "shot": "CAT-ASIDE",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\edit-v001\\narration\\CAT-ASIDE.wav",
+    "transcript": "这都什么年代了,网购比制作成衣还漂亮还便宜。",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "HOME",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\edit-v001\\narration\\HOME.wav",
+    "transcript": "看见那棵枣树吗树底下就是小满家外面的山再大也没我这框太阳舒服",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "V01",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\edit-v001\\narration\\V01.wav",
+    "transcript": "我出生在黄土高坡",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "V02",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\edit-v001\\narration\\V02.wav",
+    "transcript": "这山一道接着一道站上去 风都得先跟我打个招呼",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "V03",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\edit-v001\\narration\\V03.wav",
+    "transcript": "田里的庄稼收了,土里的香味还在。",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "V04",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\edit-v001\\narration\\V04.wav",
+    "transcript": "带白手巾的乡亲见了我,总要叫一声,逗号,喵,本地熟吗?",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  }
+]

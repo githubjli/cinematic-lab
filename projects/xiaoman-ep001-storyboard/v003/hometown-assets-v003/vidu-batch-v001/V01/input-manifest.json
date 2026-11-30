@@ -1,0 +1,12 @@
+{
+  "upload_order": [
+    {
+      "order": 1,
+      "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\assets\\BG01-RIVER-CLEAN-C001.png",
+      "source_sha256": "b195c36a71731f1eab5a51044562cd076e69d7a84e522c35b1c13b0ca1e53180",
+      "path": "BG01-RIVER-CLEAN-C001.jpg",
+      "sha256": "9263dc711f3276e3b8281056211082676042b141eaa2e5c2cc761be9549615d4",
+      "transport": "same dimensions JPEG q94 4:4:4"
+    }
+  ]
+}

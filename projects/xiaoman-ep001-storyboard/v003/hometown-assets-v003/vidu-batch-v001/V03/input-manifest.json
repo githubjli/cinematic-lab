@@ -1,0 +1,12 @@
+{
+  "upload_order": [
+    {
+      "order": 1,
+      "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\assets\\BG03-FIELDS-CLEAN-C001.png",
+      "source_sha256": "8ec6d174eda32b1c77a0f1d23bfa5ee470fcb6571e9d936c3e2c0e9204aa2b03",
+      "path": "BG03-FIELDS-CLEAN-C001-q85.jpg",
+      "sha256": "492e69a7bd13b7d63e9968356f357d44d4e26198f4478f1c2f326ac9fd9a2808",
+      "transport": "same-dim JPEG q85 4:4:4 from retained q94 upload, recover upload 504; original PNG and all candidates retained"
+    }
+  ]
+}

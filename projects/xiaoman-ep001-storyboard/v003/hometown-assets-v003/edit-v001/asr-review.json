@@ -1,0 +1,50 @@
+[
+  {
+    "shot": "V01",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\vidu-batch-v001\\V01\\results\\3575045107628857_0.mp4",
+    "transcript": "我出生在黃土高坡",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "V02",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\vidu-batch-v001\\V02\\results\\3575045429458249_0.mp4",
+    "transcript": "这山一道接着一道站上去风都得先跟我打个招呼",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "V03",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\vidu-batch-v001\\V03\\results\\3575087914364573_0.mp4",
+    "transcript": "田里的庄稼收了土里的香味还在",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "V04",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\vidu-batch-v001\\V04\\results\\3575056810520724_0.mp4",
+    "transcript": "带白手巾的相亲见了我总要叫一声逗号喵本地熟猫",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "HOME",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-intro-v002\\HT03\\results\\3574922610724869_0.mp4",
+    "transcript": "那棵枣树底下就是小满家太阳管够本苗的宝地",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "QUESTION",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\batch-P04-two-v001\\mother\\results\\3574859335287267_0.mp4",
+    "transcript": "这还没动过呢怎么跟边角一个架先搬下来",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "CAT-ASIDE",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\batch-P04-two-v001\\cat\\results\\3574838057979062_0.mp4",
+    "transcript": "这都什么年代了网购比制作成衣还漂亮还便宜",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  },
+  {
+    "shot": "HURT",
+    "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v003\\results\\3574781845097682_0.mp4",
+    "transcript": "这嫁也卖您做多少年都一样",
+    "method": "local Whisper-large-v3 ASR, not human listening/voice identity approval"
+  }
+]

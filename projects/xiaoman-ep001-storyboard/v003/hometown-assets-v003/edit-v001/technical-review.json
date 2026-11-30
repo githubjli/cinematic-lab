@@ -1,0 +1,35 @@
+{
+  "file": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v003\\hometown-assets-v003\\edit-v001\\COMMA-HOMETOWN-TO-TAILOR-FULL-v001.mp4",
+  "sha256": "2b14ec3f7ee3a18156169f2f683f4cc0c93567b99c3f584d3e5b32cc0a4bcd4e",
+  "seconds": 63.121338,
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "sample_rate": null,
+      "channels": null
+    },
+    {
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "width": null,
+      "height": null,
+      "r_frame_rate": "0/0",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  ],
+  "decode_exit": 0,
+  "decode_errors": "",
+  "review_status": "assistant 1fps visual sampling and local ASR; full real-time audio/voice identity and director acceptance pending user",
+  "audio_policy": "all cat/home source audio replaced by original local temporary voice and procedural ambience; mother/daughter original dialogue retained; no BGM added",
+  "known_limits": [
+    "procedural ambience is draft not final foley",
+    "temporary cat voice not final identity lock",
+    "original mother reverse-angle/prop support and eyebrow mole require review",
+    "full movie not complete; this is one continuous hometown and tailor sequence"
+  ]
+}
