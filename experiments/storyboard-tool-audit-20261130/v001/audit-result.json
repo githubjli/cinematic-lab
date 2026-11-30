@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-30",
+  "scope": "cinematic-lab local storyboard tool readiness",
+  "python": {
+    "path": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "pillow": "13.0.0"
+  },
+  "probes": [
+    {
+      "name": "ffmpeg7",
+      "command": [
+        "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\.tools\\python\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe",
+        "-version"
+      ],
+      "returncode": 0,
+      "log": "ffmpeg7.log",
+      "first_lines": [
+        "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+        "built with gcc 14.2.0 (Rev1, Built by MSYS2 project)",
+        "configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband",
+        "libavutil      59. 39.100 / 59. 39.100"
+      ]
+    },
+    {
+      "name": "ffmpeg9",
+      "command": [
+        "C:\\Users\\76797\\Desktop\\chatgpt\\aivideo\\tools\\avatar\\Wan2GP\\ffmpeg_bins\\ffmpeg.exe",
+        "-version"
+      ],
+      "returncode": 0,
+      "log": "ffmpeg9.log",
+      "first_lines": [
+        "ffmpeg version 9.0.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+        "built with gcc 16.1.0 (Rev2, Built by MSYS2 project)",
+        "configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband",
+        "libavutil      61.  1.101 / 61.  1.101"
+      ]
+    },
+    {
+      "name": "ffprobe",
+      "command": [
+        "C:\\Users\\76797\\Desktop\\chatgpt\\aivideo\\tools\\avatar\\Wan2GP\\ffmpeg_bins\\ffprobe.exe",
+        "-version"
+      ],
+      "returncode": 0,
+      "log": "ffprobe.log",
+      "first_lines": [
+        "ffprobe version 9.0.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+        "built with gcc 16.1.0 (Rev2, Built by MSYS2 project)",
+        "configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband",
+        "libavutil      61.  1.101 / 61.  1.101"
+      ]
+    },
+    {
+      "name": "animatic-encode",
+      "command": [
+        "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\.tools\\python\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-y",
+        "-framerate",
+        "1",
+        "-i",
+        "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\experiments\\storyboard-tool-audit-20261130\\v001\\outputs\\smoke-%02d.png",
+        "-t",
+        "3",
+        "-r",
+        "24",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\experiments\\storyboard-tool-audit-20261130\\v001\\outputs\\animatic-smoke.mp4"
+      ],
+      "returncode": 0,
+      "log": "animatic-encode.log",
+      "first_lines": []
+    },
+    {
+      "name": "animatic-probe",
+      "command": [
+        "C:\\Users\\76797\\Desktop\\chatgpt\\aivideo\\tools\\avatar\\Wan2GP\\ffmpeg_bins\\ffprobe.exe",
+        "-v",
+        "error",
+        "-show_entries",
+        "format=duration:stream=codec_name,width,height,r_frame_rate,nb_frames",
+        "-of",
+        "json",
+        "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\experiments\\storyboard-tool-audit-20261130\\v001\\outputs\\animatic-smoke.mp4"
+      ],
+      "returncode": 0,
+      "log": "animatic-probe.log",
+      "first_lines": [
+        "{",
+        "    \"programs\": [",
+        "",
+        "    ],"
+      ]
+    },
+    {
+      "name": "blender-smoke",
+      "command": [
+        "C:\\Users\\76797\\Desktop\\chatgpt\\aivideo\\tools\\blender\\blender-4.2.23-windows-x64\\blender.exe",
+        "--background",
+        "--factory-startup",
+        "--python",
+        "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\experiments\\storyboard-tool-audit-20261130\\v001\\blender-smoke.py"
+      ],
+      "returncode": 0,
+      "log": "blender-smoke.log",
+      "first_lines": [
+        "Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:34:46)",
+        "Info: Total files 0 | Changed 0 | Failed 0",
+        "Fra:1 Mem:11.46M (Peak 11.46M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cube",
+        "Fra:1 Mem:11.46M (Peak 11.46M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Plane"
+      ]
+    }
+  ],
+  "animatic_media_info": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "r_frame_rate": "24/1",
+        "nb_frames": "72"
+      }
+    ],
+    "format": {
+      "duration": "3.000000"
+    }
+  },
+  "blender_result": {
+    "version": "4.2.23 LTS",
+    "factory_startup": true,
+    "engine": "CYCLES",
+    "device": "CPU",
+    "render_size": [
+      384,
+      216
+    ],
+    "samples": 4,
+    "grease_pencil_datablock_created": true,
+    "sequence_editor_created": true,
+    "scope": "startup, Python scene, Grease Pencil datablock, VSE datablock, save and single-frame CPU render; no GUI drawing or animatic editing tested"
+  },
+  "existing_board": {
+    "script_syntax_valid": true,
+    "panel_count": 20,
+    "both_source_videos_exist": true,
+    "existing_full_board_exists": true,
+    "historical_outputs_not_overwritten": true
+  },
+  "outputs": [
+    {
+      "path": "experiments/storyboard-tool-audit-20261130/v001/outputs/animatic-smoke.mp4",
+      "sha256": "8ef71ddfad11b6333ffeaa4c7842da44d7917150de69674715dc4e6422d1ac5a",
+      "bytes": 16652
+    },
+    {
+      "path": "experiments/storyboard-tool-audit-20261130/v001/outputs/blender-clay-smoke.blend",
+      "sha256": "0a20703a199e55de08093aee743724f3ef46ad0f1a0717d3a71f27a08edb6421",
+      "bytes": 869996
+    },
+    {
+      "path": "experiments/storyboard-tool-audit-20261130/v001/outputs/blender-clay-smoke.png",
+      "sha256": "e3420cc092e1e84bf142712457a5570ebe264f9caa20f127e7cc31bbc9998ad2",
+      "bytes": 133052
+    },
+    {
+      "path": "experiments/storyboard-tool-audit-20261130/v001/outputs/smoke-01.png",
+      "sha256": "e9b129ced6fe5012930ded8cfd0e25fef51a944cac62596ad81628ea3f954e62",
+      "bytes": 13229
+    },
+    {
+      "path": "experiments/storyboard-tool-audit-20261130/v001/outputs/smoke-02.png",
+      "sha256": "f3ee06d8f869eaed65ebd2a59934104415b5d113be1b0fcf5c935e6b21bfeb47",
+      "bytes": 14041
+    },
+    {
+      "path": "experiments/storyboard-tool-audit-20261130/v001/outputs/smoke-03.png",
+      "sha256": "aebe45f5d3afb0027e56a1401712728fdbbff72e2fcd7498c18f3343cfc9b46c",
+      "bytes": 15312
+    }
+  ]
+}

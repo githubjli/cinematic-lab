@@ -1,0 +1,14 @@
+{
+  "version": "4.2.23 LTS",
+  "factory_startup": true,
+  "engine": "CYCLES",
+  "device": "CPU",
+  "render_size": [
+    384,
+    216
+  ],
+  "samples": 4,
+  "grease_pencil_datablock_created": true,
+  "sequence_editor_created": true,
+  "scope": "startup, Python scene, Grease Pencil datablock, VSE datablock, save and single-frame CPU render; no GUI drawing or animatic editing tested"
+}
