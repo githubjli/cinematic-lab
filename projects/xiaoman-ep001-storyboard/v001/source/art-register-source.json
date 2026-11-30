@@ -1,0 +1,980 @@
+{
+  "date": "2026-11-26",
+  "scope": "第一集本轮选编素材，非全项目所有文件统计",
+  "asset_count": 59,
+  "crowd_people": 12,
+  "crowd_note": "3张整板与12张单人图不重复计人；静态候选不等于已入片",
+  "sources": [
+    {
+      "path": "production/04-previs/EP001-detailed-pilot/v002/shots.json",
+      "sha256": "3f2424838dc2880a5a16b394ffa311b9724c80ffead7e184c20d849758ff86c9"
+    },
+    {
+      "path": "production/04-previs/EP001-detailed-pilot/v002/assets-selection.json",
+      "sha256": "96bda774f1955166dfe007a301064a3efbdbeb9f81d8bea70b950434154498ef"
+    },
+    {
+      "path": "production/04-previs/EP001-detailed-pilot/v002/REFERENCE-OVERRIDES-20261126-v003.json",
+      "sha256": "90c1b2168de89950f1dd4e7fc2adbe0bf6017a7b96f54c00b84b6e14386bbf7b"
+    },
+    {
+      "path": "production/04-previs/V010-EP001-004-director/v001/EP001-shots-v001.json",
+      "sha256": "09b42607f3645482d697ed86cbba1911cc3f2e8b1591b10bff9e1306f6d16499"
+    },
+    {
+      "path": "production/04-previs/EP001-ride-sequence/v002/骑行拆段与选片.md",
+      "sha256": "29133cd957d74e4b977fd8e607d4b91572652bdf3723c5b299583d1083c1b6c4"
+    },
+    {
+      "path": "production/01-story/major-versions/V009/SCRIPT-EP001-004-v003.md",
+      "sha256": "d47c36109b56bfd79383d11762a50e707d9bd6945c0dfa9dbe60df8c146a0e63"
+    },
+    {
+      "path": "production/03-art/props/adoptions/EP001-LUGGAGE-v002.json",
+      "sha256": "721d8c491b1cc27271bf541077703d072e4f8409c7436e407c52f6eeee36ca6a"
+    },
+    {
+      "path": "production/03-art/props/adoptions/EP001-CARRIER-SCALE-v003.json",
+      "sha256": "89131caa1f598f6ba70ecf4d7885e50bedca36b1e3748c1b251c74f21adf208f"
+    },
+    {
+      "path": "production/03-art/characters/EP001-crowd/v001/generation.json",
+      "sha256": "a74e8ef4a189d5072fae470c346b63efd54675c954b6b9a5b8d1c16dcdd4d0bb"
+    },
+    {
+      "path": "production/03-art/characters/EP001-crowd/v002/generation.json",
+      "sha256": "0272e7a7111bbcc6dbdee001bb646ee45fa49c4ff161cb452e9974915a4628a8"
+    },
+    {
+      "path": "production/03-art/tests/EP001-SH180/v002/generation.json",
+      "sha256": "ae5c4ceee79fe28de3e253542988c45df21a728bd2d656b0442e71969b7f0ae4"
+    },
+    {
+      "path": "production/03-art/scenes/EP001-SC01/v001/REVIEW.md",
+      "sha256": "e8229bb259113df34625e5e82e0c074bb041c34ef8fe451d4000b5ace801dd8c"
+    },
+    {
+      "path": "production/03-art/scenes/EP001-broll/v004-maple-street/README.md",
+      "sha256": "0af9c4ad855c1ccd171ec49e6601f3e2c14062200d69b998dc74c48c3da98a3a"
+    },
+    {
+      "path": "production/03-art/scenes/EP001-broll/v003-community-plaza/README.md",
+      "sha256": "8f48f67f9761e8ce7dce10c77fdfb133af992ffa5e34e43bbbbe79549a6690b9"
+    },
+    {
+      "path": "production/03-art/props/EP001-phone/v001/ui-manifest-v002.json",
+      "sha256": "633542904fc425aa396ecf315090fe235283d98e75155e554d6002df7411791a"
+    },
+    {
+      "path": "production/03-art/props/EP001-phone/v003-lodging/asset-index.json",
+      "sha256": "4c058874c2707fe4a6174749024390e6332407ca28acd0191ac18fcf1db5fbb5"
+    },
+    {
+      "path": "production/07-edit/EP001/doorway-continuity/v002/edit-manifest.json",
+      "sha256": "d342c688aff98edee8bf91c60cd722e5ca8cd448d7ff593bd48aa3c1e4903d37"
+    },
+    {
+      "path": "production/06-feedback/EP001-carrier-scale-local-v002/REVIEW.md",
+      "sha256": "c3c60a0c13b0db0ed96c6219845ea3d1f41f597702318c7ec275ce17d10e4d96"
+    }
+  ],
+  "assets": [
+    {
+      "id": "XM-ID",
+      "title": "小满·棕黑双辫身份",
+      "path": "production/03-art/characters/v013-first-delivery/HAIR-ARRIVAL-C001.png",
+      "category": "人物",
+      "scene": "A/C/D",
+      "status": "当前测试引用",
+      "note": "本人右眉最外尾痣、清瘦成年脸、叶框耳环；正面痣在画面左侧。",
+      "sha256": "43445c042c3608323c78c94ab175b61f7de57b046497234c637c4ab049452fce",
+      "bytes": 2167302,
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "XM-C",
+      "title": "小满·奶白麻布风衣三面",
+      "path": "production/03-art/characters/v013-first-delivery/OUTFIT-ARRIVAL-C001.png",
+      "category": "人物",
+      "scene": "A/C/D",
+      "status": "当前测试引用",
+      "note": "第一集选用C赴京造型；区别于单辫在京风衣。",
+      "sha256": "1236e6f14d622277723ce2e05ef940e65bdc9a9673020cf238ed97587ac16c20",
+      "bytes": 1953194,
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "CAT",
+      "title": "逗号·干净单猫参考",
+      "path": "production/09-ai-production/video/packages/EP001-contact-tests/v001/references/CAT-SINGLE.png",
+      "category": "动物",
+      "scene": "A/C/D",
+      "status": "接触测试已使用参考",
+      "note": "接触包内已有干净裁片；可看脸和毛色，脚底/尾巴未完整展示，不能当完整全身转面。",
+      "sha256": "31c6a7aa5de324b4087d93569fe423cd6fe2d8e62c4534ce612dd251c8c292db",
+      "bytes": 571833,
+      "dimensions": [
+        468,
+        716
+      ]
+    },
+    {
+      "id": "OLD-CAT",
+      "title": "逗号·旧污染裁片",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/CAT.png",
+      "category": "历史待统一",
+      "scene": "A/C/D",
+      "status": "旧源裁片／布局代理",
+      "note": "左缘带邻猫残片和底部色板，不再默认直接上传；干净单猫引用CAT。",
+      "sha256": "91cbceedcddc949eeae8f4e9750853cd811ba76b07d9b12795f9277b01640796",
+      "bytes": 850825,
+      "dimensions": [
+        606,
+        870
+      ]
+    },
+    {
+      "id": "MOTHER",
+      "title": "许桂兰·正面缓存",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/MOTHER.png",
+      "category": "人物缓存",
+      "scene": "B/电话",
+      "status": "旧源裁片／布局代理",
+      "note": "拆镜正面缓存；完整身份与三面原板见MOTHER-MASTER。缺的是拿布动作状态及场景反打，不是没有侧背设定。",
+      "sha256": "1af373711b24b654fe269cd283642a51e3c84c57337ab9383abf9b352a2968c7",
+      "bytes": 116623,
+      "dimensions": [
+        276,
+        307
+      ]
+    },
+    {
+      "id": "BUYER",
+      "title": "收布人·正面缓存",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/BUYER.png",
+      "category": "人物缓存",
+      "scene": "B",
+      "status": "旧源裁片／布局代理",
+      "note": "拆镜正面缓存；完整脸与三面原板见BUYER-MASTER。拿手机/布秤旁动作与反打未补。",
+      "sha256": "6ab3346032cbbec0b722caa1aaa03dea393fea13d8803cd71175f718b98817fe",
+      "bytes": 195742,
+      "dimensions": [
+        199,
+        532
+      ]
+    },
+    {
+      "id": "MOTHER-MASTER",
+      "title": "许桂兰·身份与三面原板",
+      "path": "production/03-art/handoffs/V009-EP001-004/v001/images/CAST-TURNS-C002.png",
+      "category": "人物",
+      "scene": "B/电话",
+      "status": "现有身份与三面参考",
+      "note": "仅取第一行母亲；下两行赵/韩不是本集新增人物。角色拿布状态仍待按剧情落实。",
+      "sha256": "de3d4751a4bff161eddd38c1cf55f0b788b57cd7ee8edd60ec3e8dfb26e89947",
+      "bytes": 1983933,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommended_crop_normalized": [
+        0,
+        0,
+        1,
+        0.335
+      ]
+    },
+    {
+      "id": "BUYER-MASTER",
+      "title": "收布人·身份与三面原板",
+      "path": "production/03-art/handoffs/V009-EP001-004/v001/images/CAST-SUPPORT-C002.png",
+      "category": "人物",
+      "scene": "B",
+      "status": "现有身份与三面参考",
+      "note": "仅取左列；中列是旧试穿者、右列摄影师，本集不调用。板上人物介绍不自动写入剧情。",
+      "sha256": "363e42b0f65b28b708fc938ab53ead4a843582b3c01e6191928584cdea63c31b",
+      "bytes": 2222794,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "recommended_crop_normalized": [
+        0,
+        0,
+        0.335,
+        1
+      ]
+    },
+    {
+      "id": "CBD-01",
+      "title": "橄榄短夹克女性",
+      "path": "production/03-art/characters/EP001-crowd/v001/CBD-01.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "已有全身单人图；无精确走位、转面及动态验收。",
+      "sha256": "f362012b963931c106a5a18641c5b21b660c3b3b481d5cbecd8f9e8601997b21",
+      "bytes": 452366,
+      "dimensions": [
+        444,
+        887
+      ]
+    },
+    {
+      "id": "CBD-02",
+      "title": "藏蓝西装眼镜男性",
+      "path": "production/03-art/characters/EP001-crowd/v001/CBD-02.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "已有全身单人图；无精确走位、转面及动态验收。",
+      "sha256": "ea5f26742baf31dbe3425ec2ea9b566032c32a8b6e200cd8583b018ad7ecf0b0",
+      "bytes": 460174,
+      "dimensions": [
+        443,
+        887
+      ]
+    },
+    {
+      "id": "CBD-03",
+      "title": "莓紫开衫女性",
+      "path": "production/03-art/characters/EP001-crowd/v001/CBD-03.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "已有全身单人图；无精确走位、转面及动态验收。",
+      "sha256": "b8708b8faceee24f1ab73ea6ef10f8f326b98399a4e27da6a534c54add0f2ee6",
+      "bytes": 506628,
+      "dimensions": [
+        443,
+        887
+      ]
+    },
+    {
+      "id": "CBD-04",
+      "title": "灰蓝工装男性",
+      "path": "production/03-art/characters/EP001-crowd/v001/CBD-04.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "已有全身单人图；无精确走位、转面及动态验收。",
+      "sha256": "849644c7015ec267d611db9d97737c31f06ddd40f03aeb88fcdb1722473d72dd",
+      "bytes": 482800,
+      "dimensions": [
+        444,
+        887
+      ]
+    },
+    {
+      "id": "CBD-05",
+      "title": "香槟上衣／棕阔腿裤女性",
+      "path": "production/03-art/characters/EP001-crowd/v002/CBD-05.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "已有全身单人图；无精确走位、转面及动态验收。",
+      "sha256": "6afb4d475cdd8796f1e914fb6e5417c916c247b3303c18e9e40b48888c40511e",
+      "bytes": 442733,
+      "dimensions": [
+        444,
+        887
+      ]
+    },
+    {
+      "id": "CBD-06",
+      "title": "灰粉纱裙／珍珠女性",
+      "path": "production/03-art/characters/EP001-crowd/v002/CBD-06.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "已有全身单人图；无精确走位、转面及动态验收。",
+      "sha256": "a7164acb81f30c0cbf2aecd598c653aeaa93e0facdfcfbc902ab73ef7f1cf593",
+      "bytes": 473276,
+      "dimensions": [
+        443,
+        887
+      ]
+    },
+    {
+      "id": "CBD-07",
+      "title": "雾蓝马甲／银饰女性",
+      "path": "production/03-art/characters/EP001-crowd/v002/CBD-07.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "已有全身单人图；无精确走位、转面及动态验收。",
+      "sha256": "ceed1a2a14e1bf4c53a1d46df6d82542a277c1eb81e8c1316ab2cb9ff8a77da0",
+      "bytes": 454545,
+      "dimensions": [
+        443,
+        887
+      ]
+    },
+    {
+      "id": "CBD-08",
+      "title": "孔雀绿裹身裙／绿饰女性",
+      "path": "production/03-art/characters/EP001-crowd/v002/CBD-08.png",
+      "category": "群众",
+      "scene": "商业街",
+      "status": "静态选角候选",
+      "note": "骑行v002明确建议放在橱窗旁；未见视频提交记录。",
+      "sha256": "d61daaf979fb00ccbf22facafc8b4c8bbcdd65c53322ffb8ed79abd040af192c",
+      "bytes": 479568,
+      "dimensions": [
+        444,
+        887
+      ]
+    },
+    {
+      "id": "HUTONG-01",
+      "title": "铁锈红针织／提菜女性",
+      "path": "production/03-art/characters/EP001-crowd/v001/HUTONG-01.png",
+      "category": "群众",
+      "scene": "胡同/社区",
+      "status": "静态选角候选",
+      "note": "骑行v002建议提菜出巷，与小满让行；动作未制作。",
+      "sha256": "87dfd3f1e1060d644e70f67d58fa2dde1b0d850fb7ab21dfce43e61508a5392b",
+      "bytes": 498373,
+      "dimensions": [
+        444,
+        887
+      ]
+    },
+    {
+      "id": "HUTONG-02",
+      "title": "海军蓝夹克／报纸男性",
+      "path": "production/03-art/characters/EP001-crowd/v001/HUTONG-02.png",
+      "category": "群众",
+      "scene": "胡同/社区",
+      "status": "静态选角候选",
+      "note": "可作街坊储备，不替代赵角色，不当晨练动作已完成。",
+      "sha256": "4a265da48215e1b50e329bd1084d83228f3291f21392106f9b60e938a7cf1e79",
+      "bytes": 499180,
+      "dimensions": [
+        443,
+        887
+      ]
+    },
+    {
+      "id": "HUTONG-03",
+      "title": "烟紫马甲／折扇长者",
+      "path": "production/03-art/characters/EP001-crowd/v001/HUTONG-03.png",
+      "category": "群众",
+      "scene": "胡同/社区",
+      "status": "静态选角候选",
+      "note": "可作街坊储备，不替代赵角色，不当晨练动作已完成。",
+      "sha256": "60fcdd72b1244167a0595c31ec38733932c5f05b71399fc8ea12f381e8068822",
+      "bytes": 496245,
+      "dimensions": [
+        443,
+        887
+      ]
+    },
+    {
+      "id": "HUTONG-04",
+      "title": "苔绿夹克／保温杯长者",
+      "path": "production/03-art/characters/EP001-crowd/v001/HUTONG-04.png",
+      "category": "群众",
+      "scene": "胡同/社区",
+      "status": "静态选角候选",
+      "note": "可作街坊储备，不替代赵角色，不当晨练动作已完成。",
+      "sha256": "c34efe37e0fc95da8cb0b039832198a5ea5700838d05a2479e3fc19baaa9cbf3",
+      "bytes": 494306,
+      "dimensions": [
+        444,
+        887
+      ]
+    },
+    {
+      "id": "CBD-SHEET",
+      "title": "商业街通勤四人",
+      "path": "production/03-art/characters/EP001-crowd/v001/CBD-C001.png",
+      "category": "群众整板",
+      "scene": "选角库",
+      "status": "静态选角候选",
+      "note": "本册整板展示与单人图是同组素材，不重复计算人数。",
+      "sha256": "22bf2b837b1da9f57a45e2510bfd6302a1498ace7fd555c8add750723c69e77a",
+      "bytes": 2047955,
+      "dimensions": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "FASHION-SHEET",
+      "title": "商业街时装珠宝四人",
+      "path": "production/03-art/characters/EP001-crowd/v002/CBD-FASHION-C001.png",
+      "category": "群众整板",
+      "scene": "选角库",
+      "status": "静态选角候选",
+      "note": "本册整板展示与单人图是同组素材，不重复计算人数。",
+      "sha256": "ffc0c4a64dfad268a92150cba4946e5969512bcd3af2f0eeb9ac66774130d848",
+      "bytes": 1989747,
+      "dimensions": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "HUTONG-SHEET",
+      "title": "胡同街坊四人",
+      "path": "production/03-art/characters/EP001-crowd/v001/HUTONG-C001.png",
+      "category": "群众整板",
+      "scene": "选角库",
+      "status": "静态选角候选",
+      "note": "本册整板展示与单人图是同组素材，不重复计算人数。",
+      "sha256": "6ed9f6c6eb8fdfc05987ce3f0d274b74397f9aef30f81549e272227cccbc337c",
+      "bytes": 2118031,
+      "dimensions": [
+        1774,
+        887
+      ]
+    },
+    {
+      "id": "SC01-MASTER",
+      "title": "主剧情橱窗",
+      "path": "production/03-art/scenes/EP001-SC01/v001/SC01-MASTER-C001.png",
+      "category": "场景",
+      "scene": "A",
+      "status": "当前场景候选",
+      "note": "炭灰陈列外套、右侧坐垫/空价签、玻璃下沿/竖框；不是角色换装图。",
+      "sha256": "0616f242b22360afbd1cc0226514a9db37b38c668d97c6f3fb4201086492a994",
+      "bytes": 2210300,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "SC01-FIRST",
+      "title": "肩线动作首帧",
+      "path": "production/03-art/scenes/EP001-SC01/v002/SH020A-FIRST-C002.png",
+      "category": "镜头首帧",
+      "scene": "A",
+      "status": "测试候选",
+      "note": "维持小满在玻璃外，手指及倒影几何未通过；不是场景多角度母版。",
+      "sha256": "0467aaedcc6c60dbc90078d0e5fb4eb073b96e109b95d9823d885d5acedfe745",
+      "bytes": 2454313,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "PRICE",
+      "title": "橱窗空白价签",
+      "path": "production/03-art/scenes/EP001-SC01/v003-inserts/PRICE-C002.png",
+      "category": "道具/插入",
+      "scene": "A",
+      "status": "替代剪法候选",
+      "note": "无手价签插入；金额未知，尚不能独立证明她因价格停手。",
+      "sha256": "7ba8715dac1c0b5e0fa1beea885b4938dc5076b5dde120f13a4a630c1e76c1e8",
+      "bytes": 2206597,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "WINDOW-PHOTO",
+      "title": "橱窗手机照片",
+      "path": "production/03-art/props/EP001-phone/v001/EP001-WINDOW-PHOTO-C001.png",
+      "category": "跨集道具",
+      "scene": "A→EP004",
+      "status": "衍生候选",
+      "note": "从SC01母图裁出，EP004手机照片依赖；主外套或机位变更必须同步。",
+      "sha256": "1e99ebce9485d60acc6a7acc7624e57bfba232306402510af8f4a3c1ca68cfb0",
+      "bytes": 791394,
+      "dimensions": [
+        440,
+        760
+      ]
+    },
+    {
+      "id": "SC02",
+      "title": "家乡旧裁缝铺顶视布局",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/SC02.png",
+      "category": "场景代理",
+      "scene": "B",
+      "status": "旧源裁片／布局代理",
+      "note": "只有窗、旧台、布秤、门和活动区示意，没有精绘主视/反打。",
+      "sha256": "8e6e9a6d0681a55adc52a10c25c8a66171d9ed9134e324227fb5c26b65612965",
+      "bytes": 47382,
+      "dimensions": [
+        1040,
+        650
+      ]
+    },
+    {
+      "id": "SC03-LEGACY",
+      "title": "红墙路线旧布局",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/SC03.png",
+      "category": "场景代理",
+      "scene": "C",
+      "status": "旧源裁片／布局代理",
+      "note": "原空间代理留存；全身红墙新首帧只落实单机位。",
+      "sha256": "9ccff0ace430c133a04fa5d4c66690e3631a1e4c855e1b504c44b4e4f3844c9b",
+      "bytes": 45811,
+      "dimensions": [
+        1040,
+        650
+      ]
+    },
+    {
+      "id": "SC04-LEGACY",
+      "title": "失约住处旧布局",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/SC04.png",
+      "category": "场景代理",
+      "scene": "D",
+      "status": "旧源裁片／布局代理",
+      "note": "旧布局与新门前首帧需定轴线；不与赵家四合院混用。",
+      "sha256": "d8b8b09ccc78d659aa76051d7cfc6081d14259e14bbbce7ed6f286016ee5b105",
+      "bytes": 45335,
+      "dimensions": [
+        1040,
+        650
+      ]
+    },
+    {
+      "id": "RIDE",
+      "title": "红墙骑行全身C002",
+      "path": "production/03-art/tests/EP001-SH180/v002/SH180-FIRST-C002-16x9.png",
+      "category": "镜头首帧",
+      "scene": "C",
+      "status": "当前骑行测试输入",
+      "note": "向画面右行；小猫包前篮、靛蓝行李后架。全身动态与固定结构未通过。",
+      "sha256": "3b86f70b64338e370e6717bc4e1dae7746ec0f758e55aa6702b98b4883eb4730",
+      "bytes": 1848641,
+      "dimensions": [
+        1664,
+        936
+      ]
+    },
+    {
+      "id": "UNLOCK-CLOSED",
+      "title": "自行车环锁·闭合",
+      "path": "production/03-art/tests/EP001-departure-arrival/v001/SH160B-UNLOCK-FIRST-C001.png",
+      "category": "动作状态",
+      "scene": "C",
+      "status": "状态参考",
+      "note": "闭合状态图；连续开锁动画曾失败，不将静帧硬切当运动通过。",
+      "sha256": "954b8cc8c9d5fcf2a37aba1d698a0262845518b0edd58efe87f35daef47ce623",
+      "bytes": 2302255,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "UNLOCK-OPEN",
+      "title": "自行车环锁·开启",
+      "path": "production/03-art/tests/EP001-departure-arrival/v001/SH160B-UNLOCK-END-C002.png",
+      "category": "动作状态",
+      "scene": "C",
+      "status": "状态参考",
+      "note": "开口末态图；本集机械暂缓。",
+      "sha256": "2d50958f01ec063d4189b7c457b4f7ac0409abceeb375a1c58097b0a7feab60c",
+      "bytes": 2283047,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "COAST",
+      "title": "脚踏滑行紧景",
+      "path": "production/03-art/tests/EP001-departure-arrival/v001/SH180B-COAST-FIRST-C002.png",
+      "category": "镜头首帧",
+      "scene": "C",
+      "status": "局部测试参考",
+      "note": "白鞋朝左、深色链罩；与全身版鞋朝右/橙链罩不直接混接，不能镜像修复。",
+      "sha256": "8904347ef92c524e1ed0f94a49982d2bb2e3c94fe8f28e3f0cef5d34d175451d",
+      "bytes": 821516,
+      "dimensions": [
+        960,
+        540
+      ]
+    },
+    {
+      "id": "DOOR",
+      "title": "失约住处门前",
+      "path": "production/03-art/tests/EP001-departure-arrival/v001/SH210-DOOR-FIRST-C001.png",
+      "category": "场景/首帧",
+      "scene": "D",
+      "status": "当前测试候选",
+      "note": "闭锁门、灰砖与斜光；门牌未知。不是赵院。",
+      "sha256": "3f5d0081d453f6839a4914d528da9e08ff4459ec5b56eb1b56ec099c05071e52",
+      "bytes": 2435501,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "CARRIER-SCALE",
+      "title": "门前两包当前比例",
+      "path": "production/03-art/tests/EP001-carrier-scale/v001/SH210-CARRIER-SCALE80-C003.png",
+      "category": "比例首帧",
+      "scene": "D",
+      "status": "用户缩小需求／候选",
+      "note": "猫耳短尾猫包近似宽高各0.8；普通行李不改，落点/容量未实测。",
+      "sha256": "99b3f146e1b37e41e74d1b8b63f7a10da0015f4bcdfacb446212a1aca92f7f81",
+      "bytes": 2072216,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "LUGGAGE",
+      "title": "普通行李·靛蓝砖红",
+      "path": "production/03-art/props/bags-redesign/v001/BAG-LUGGAGE-C001.png",
+      "category": "道具",
+      "scene": "A/C/D",
+      "status": "用户确认采用",
+      "note": "靛蓝帆布、砖红双提带/纵带、黄铜、本白正面角补丁、深色底。",
+      "sha256": "07b8dc153026e5d27b1b3a27a82c5c7d3e1cb1f0466cb3deaff7d78921f165a1",
+      "bytes": 2442194,
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "CARRIER",
+      "title": "猫包·猫耳短尾C002",
+      "path": "production/03-art/props/bags-redesign/v001/BAG-CARRIER-C002.png",
+      "category": "道具",
+      "scene": "A/C/D",
+      "status": "当前设计方向",
+      "note": "看包体设计；图中携带人物不是小满身份母版。门前比例另查CARRIER-SCALE。",
+      "sha256": "7c83659b218fa40f8ed903fab38aba24e7e21c1922d83c05b5e99f84ff79e586",
+      "bytes": 2729208,
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "BIKE-LEGACY",
+      "title": "共享单车原裁片",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/BIKE.png",
+      "category": "道具代理",
+      "scene": "C",
+      "status": "旧源裁片／布局代理",
+      "note": "橙车方向；结构与当前骑行C002存在差别，需单独统一车体、车锁与支架。",
+      "sha256": "1e2c9c990126432b9fcd73a914db3f1fce17f4fc1a41181f71dabd7e17e6d910",
+      "bytes": 192856,
+      "dimensions": [
+        300,
+        315
+      ]
+    },
+    {
+      "id": "PHONE-PLATE",
+      "title": "橱窗段手机握持底板",
+      "path": "production/03-art/props/EP001-phone/v001/PHONE-PLATE-C001.png",
+      "category": "道具底板",
+      "scene": "A",
+      "status": "当前合成候选",
+      "note": "静态握手，界面后期覆盖；不代表手指输入已完成。",
+      "sha256": "e7dedd112df69cbab2ba82d60dc283954a28ac91b169a216dbbbf20cb282de1a",
+      "bytes": 1656774,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "UI-CAMERA",
+      "title": "相机预览",
+      "path": "production/03-art/props/EP001-phone/v001/ui-v002/camera-preview-full.png",
+      "category": "手机界面",
+      "scene": "A",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "0721d2e7a4a499b45aa09cbdfb5d1d6059cba0becf218936cd3b1f4e40e77842",
+      "bytes": 3213818,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "UI-CHAT",
+      "title": "试工回复",
+      "path": "production/03-art/props/EP001-phone/v001/ui-v002/chat-4-full.png",
+      "category": "手机界面",
+      "scene": "A",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "3fa6df83d6b50808e32be4ad5beca4bee9474e249508dfbe239aac38616c0946",
+      "bytes": 2828566,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "UI-CALL",
+      "title": "母亲来电",
+      "path": "production/03-art/props/EP001-phone/v002-call/ring.png",
+      "category": "手机界面",
+      "scene": "A",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "66f1e45ea96d8ac17a16636a6dcc5faf1f323eaada7f60da75b772bf6bd840d5",
+      "bytes": 636578,
+      "dimensions": [
+        832,
+        468
+      ]
+    },
+    {
+      "id": "UI-CONNECT",
+      "title": "通话中",
+      "path": "production/03-art/props/EP001-phone/v002-call/connected.png",
+      "category": "手机界面",
+      "scene": "A",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "4e7911a1e2a8ca93f627fbdf1aa0032e1dc3ae8d2e3f99beb4eb1cadd2ed6b8c",
+      "bytes": 634819,
+      "dimensions": [
+        832,
+        468
+      ]
+    },
+    {
+      "id": "UI-REFUND",
+      "title": "退款提示",
+      "path": "production/03-art/props/EP001-phone/v003-lodging/refund.png",
+      "category": "手机界面",
+      "scene": "D",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "382f63ff86520d75a624f97d5b609b831aa541cdf67754bed4a24ac1040b76cf",
+      "bytes": 490409,
+      "dimensions": [
+        832,
+        468
+      ]
+    },
+    {
+      "id": "UI-SENT",
+      "title": "首家咨询已发出",
+      "path": "production/03-art/props/EP001-phone/v003-lodging/first-sent.png",
+      "category": "手机界面",
+      "scene": "D",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "39fef633101aa574643069571d50a94a25f8be2351184f941bec6ed002beb01f",
+      "bytes": 499524,
+      "dimensions": [
+        832,
+        468
+      ]
+    },
+    {
+      "id": "UI-WAIT",
+      "title": "首家等待回复",
+      "path": "production/03-art/props/EP001-phone/v003-lodging/first-waiting.png",
+      "category": "手机界面",
+      "scene": "D",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "0aa41f5d9eac9dcec898a390ec62aed0f732ed2595a550da6f51d715f8db55a3",
+      "bytes": 502202,
+      "dimensions": [
+        832,
+        468
+      ]
+    },
+    {
+      "id": "UI-NEXT",
+      "title": "第二家继续输入",
+      "path": "production/03-art/props/EP001-phone/v003-lodging/next-composing.png",
+      "category": "手机界面",
+      "scene": "D",
+      "status": "可编辑合成候选",
+      "note": "有SVG/PNG及状态时序；第二家未发送，不编回复、金额、地址；真实点按未拍。",
+      "sha256": "c4c91a91c3c164129e4fcdfaab7d93a99f4d5ad30888cc76031af190da66857f",
+      "bytes": 498104,
+      "dimensions": [
+        832,
+        468
+      ]
+    },
+    {
+      "id": "LISTEN",
+      "title": "门前左手接听",
+      "path": "production/03-art/tests/EP001-arrival-blocking/v001/SH220-LISTEN-FIRST-C001.png",
+      "category": "镜头首帧",
+      "scene": "D",
+      "status": "表演候选",
+      "note": "左手手机方向与后续放低保持；末段笑意、手指和机身细节仍需查。",
+      "sha256": "720610a7340e59cf4f506de405efdd82ff393a143476a96e71df1acb44ce9477",
+      "bytes": 2044156,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "REACTION",
+      "title": "门前中性反应",
+      "path": "production/03-art/tests/EP001-arrival-performance/v001/SH230B-REACTION-FIRST-C001.png",
+      "category": "镜头首帧",
+      "scene": "D",
+      "status": "表演候选",
+      "note": "中性首尾控制用于抑制提前微笑，不等于每帧表演已通过。",
+      "sha256": "a424f1c1d1055be825a529177d0239131d7b384fcd1f59b72ade04b3489cba9e",
+      "bytes": 2017471,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "STREET-MAPLE",
+      "title": "珠宝街道·红绿枫树",
+      "path": "production/03-art/scenes/EP001-broll/v004-maple-street/BR010-JEWELRY-MAPLE-C004.png",
+      "category": "环境空镜",
+      "scene": "商业街延伸",
+      "status": "用户树种需求／候选",
+      "note": "独立珠宝/雕塑陈列，主外套仍在转角；与SC01金叶反射连续性待统一。",
+      "sha256": "b1c25fb3dc0b2c332ac3a2133d43d026f9e7def3f45d2d6a2a2c222bea7a3ab7",
+      "bytes": 2646499,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "DUSK",
+      "title": "红墙胡同·傍晚",
+      "path": "production/03-art/scenes/EP001-broll/v001/BR020-REDWALL-DUSK-C001.png",
+      "category": "环境空镜",
+      "scene": "C/D可选",
+      "status": "时段候选",
+      "note": "秋日红墙灰砖气质，不是精确地理复原；剪入点未锁定。",
+      "sha256": "7d7bee64273a6a32aa0fa3fe8e178bbe62c3e81151b834a40b196a3f38928740",
+      "bytes": 2860430,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "PLAZA",
+      "title": "巷中现代社区银杏广场",
+      "path": "production/03-art/scenes/EP001-broll/v003-community-plaza/BR050-COMMUNITY-PLAZA-C002.png",
+      "category": "场景/空镜",
+      "scene": "跨场可选",
+      "status": "最新设施方案候选",
+      "note": "红墙外大银杏、长木椅、松灌木、弧道与老人健身区；未确定与EP002长椅同址。",
+      "sha256": "8232b3af56031bc39499d2b1538479ca87dce4202489b23cd17665cbe4d1647d",
+      "bytes": 3181620,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "MOON",
+      "title": "暖红大月升",
+      "path": "production/03-art/scenes/EP001-broll/v001/BR030-MOONRISE-C002.png",
+      "category": "跨集备用",
+      "scene": "夜景备用",
+      "status": "跨集候选",
+      "note": "用户要求暖红且直径增大至少80%；不自动插入第一集傍晚。",
+      "sha256": "5b84a14579640a672671e256eae92b764c41699c19f12a503f5e04e5ce4e5ab4",
+      "bytes": 1878788,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "SUNRISE",
+      "title": "胡同晨光",
+      "path": "production/03-art/scenes/EP001-broll/v001/BR040-SUNRISE-C001.png",
+      "category": "跨集备用",
+      "scene": "EP002备用",
+      "status": "跨集候选",
+      "note": "第二集清晨候选，不能混称第一集白天/傍晚素材。",
+      "sha256": "f91b1dee3c61f07da0f2f8ae4e8c1dd11b475c834c059b76195ccc891d7a3fc4",
+      "bytes": 1922738,
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "OLD-LUGGAGE",
+      "title": "旧深灰行李缓存",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/LUGGAGE.png",
+      "category": "历史排除",
+      "scene": "C/D",
+      "status": "旧源裁片／布局代理",
+      "note": "已被用户指图纠正；仅追溯，不再作为生成输入。",
+      "sha256": "213d94c027ab92b5f3eba47d8c76ca0be7551b381ee39a71f06ece862e34e0b0",
+      "bytes": 125306,
+      "dimensions": [
+        351,
+        178
+      ]
+    },
+    {
+      "id": "OLD-WINDOW",
+      "title": "旧橱窗外套误引用",
+      "path": "production/04-previs/EP001-detailed-pilot/v002/references/WINDOW-COAT.png",
+      "category": "历史排除",
+      "scene": "A",
+      "status": "旧源裁片／布局代理",
+      "note": "实际为旧短发人物板，已排除；橱窗改用SC01当前母图。",
+      "sha256": "25d5017d41aa62bc5b96ccffbcdc63a84259e519cbb2ceb70e61c01e8db98ef4",
+      "bytes": 2638425,
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "OLD-NOEAR",
+      "title": "旧无耳猫包接触首帧",
+      "path": "production/03-art/tests/EP001-cat-contact/v001/SH030-FIRST-864x480.png",
+      "category": "历史待统一",
+      "scene": "A",
+      "status": "旧局部测试",
+      "note": "旧接触有方法价值，设计与门前猫耳款不一致，不无说明混剪。",
+      "sha256": "515f11c7bd24d4a3c3bf0b51f86d4d3e7f8421b86f9e8e9646152100568501dc",
+      "bytes": 1060811,
+      "dimensions": [
+        864,
+        480
+      ]
+    },
+    {
+      "id": "BAD-REFLECT",
+      "title": "倒影双痣测试C004",
+      "path": "production/03-art/tests/EP001-reflection/v001/SH040B-FIRST-C004.png",
+      "category": "不采用候选",
+      "scene": "A",
+      "status": "阻断未通过",
+      "note": "倒影眉痣双侧残留；本册只登记，不用作新设定示范。",
+      "sha256": "629c0d8b79cb5f6d38adf20784946bf679fd5b1f8b98a1899d324162230a02f3",
+      "bytes": 1857865,
+      "dimensions": [
+        1672,
+        941
+      ]
+    }
+  ]
+}

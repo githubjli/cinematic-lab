@@ -1,0 +1,8 @@
+references/
+generated/
+output/
+runtime/
+review/*.jpg
+review/*.png
+source/art-settings-original.pdf
+__pycache__/

@@ -1,0 +1,27 @@
+{
+  "shots": 9,
+  "planned_seconds": 55,
+  "pdf_pages": 3,
+  "frame_dimensions": [
+    960,
+    540
+  ],
+  "krita_layer_count": 11,
+  "krita_readback_dimensions": [
+    2110,
+    1720
+  ],
+  "krita_readback_mean_absolute_pixel_error": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "animatic": {
+    "width": 1280,
+    "height": 720,
+    "duration": "55.000000",
+    "fps": "24/1",
+    "audio": "none"
+  },
+  "status": "technical-checks-pass; manual visual/motion/audio reviews separate"
+}

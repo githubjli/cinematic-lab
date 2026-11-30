@@ -1,0 +1,179 @@
+[
+  {
+    "id": "XM-ID",
+    "title": "小满·棕黑双辫身份",
+    "path": "production/03-art/characters/v013-first-delivery/HAIR-ARRIVAL-C001.png",
+    "category": "人物",
+    "scene": "A/C/D",
+    "status": "当前测试引用",
+    "note": "本人右眉最外尾痣、清瘦成年脸、叶框耳环；正面痣在画面左侧。",
+    "sha256": "43445c042c3608323c78c94ab175b61f7de57b046497234c637c4ab049452fce",
+    "bytes": 2167302,
+    "dimensions": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "XM-C",
+    "title": "小满·奶白麻布风衣三面",
+    "path": "production/03-art/characters/v013-first-delivery/OUTFIT-ARRIVAL-C001.png",
+    "category": "人物",
+    "scene": "A/C/D",
+    "status": "当前测试引用",
+    "note": "第一集选用C赴京造型；区别于单辫在京风衣。",
+    "sha256": "1236e6f14d622277723ce2e05ef940e65bdc9a9673020cf238ed97587ac16c20",
+    "bytes": 1953194,
+    "dimensions": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "CAT",
+    "title": "逗号·干净单猫参考",
+    "path": "production/09-ai-production/video/packages/EP001-contact-tests/v001/references/CAT-SINGLE.png",
+    "category": "动物",
+    "scene": "A/C/D",
+    "status": "接触测试已使用参考",
+    "note": "接触包内已有干净裁片；可看脸和毛色，脚底/尾巴未完整展示，不能当完整全身转面。",
+    "sha256": "31c6a7aa5de324b4087d93569fe423cd6fe2d8e62c4534ce612dd251c8c292db",
+    "bytes": 571833,
+    "dimensions": [
+      468,
+      716
+    ]
+  },
+  {
+    "id": "MOTHER-MASTER",
+    "title": "许桂兰·身份与三面原板",
+    "path": "production/03-art/handoffs/V009-EP001-004/v001/images/CAST-TURNS-C002.png",
+    "category": "人物",
+    "scene": "B/电话",
+    "status": "现有身份与三面参考",
+    "note": "仅取第一行母亲；下两行赵/韩不是本集新增人物。角色拿布状态仍待按剧情落实。",
+    "sha256": "de3d4751a4bff161eddd38c1cf55f0b788b57cd7ee8edd60ec3e8dfb26e89947",
+    "bytes": 1983933,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "recommended_crop_normalized": [
+      0,
+      0,
+      1,
+      0.335
+    ]
+  },
+  {
+    "id": "BUYER-MASTER",
+    "title": "收布人·身份与三面原板",
+    "path": "production/03-art/handoffs/V009-EP001-004/v001/images/CAST-SUPPORT-C002.png",
+    "category": "人物",
+    "scene": "B",
+    "status": "现有身份与三面参考",
+    "note": "仅取左列；中列是旧试穿者、右列摄影师，本集不调用。板上人物介绍不自动写入剧情。",
+    "sha256": "363e42b0f65b28b708fc938ab53ead4a843582b3c01e6191928584cdea63c31b",
+    "bytes": 2222794,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "recommended_crop_normalized": [
+      0,
+      0,
+      0.335,
+      1
+    ]
+  },
+  {
+    "id": "SC01-MASTER",
+    "title": "主剧情橱窗",
+    "path": "production/03-art/scenes/EP001-SC01/v001/SC01-MASTER-C001.png",
+    "category": "场景",
+    "scene": "A",
+    "status": "当前场景候选",
+    "note": "炭灰陈列外套、右侧坐垫/空价签、玻璃下沿/竖框；不是角色换装图。",
+    "sha256": "0616f242b22360afbd1cc0226514a9db37b38c668d97c6f3fb4201086492a994",
+    "bytes": 2210300,
+    "dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "RIDE",
+    "title": "红墙骑行全身C002",
+    "path": "production/03-art/tests/EP001-SH180/v002/SH180-FIRST-C002-16x9.png",
+    "category": "镜头首帧",
+    "scene": "C",
+    "status": "当前骑行测试输入",
+    "note": "向画面右行；小猫包前篮、靛蓝行李后架。全身动态与固定结构未通过。",
+    "sha256": "3b86f70b64338e370e6717bc4e1dae7746ec0f758e55aa6702b98b4883eb4730",
+    "bytes": 1848641,
+    "dimensions": [
+      1664,
+      936
+    ]
+  },
+  {
+    "id": "DOOR",
+    "title": "失约住处门前",
+    "path": "production/03-art/tests/EP001-departure-arrival/v001/SH210-DOOR-FIRST-C001.png",
+    "category": "场景/首帧",
+    "scene": "D",
+    "status": "当前测试候选",
+    "note": "闭锁门、灰砖与斜光；门牌未知。不是赵院。",
+    "sha256": "3f5d0081d453f6839a4914d528da9e08ff4459ec5b56eb1b56ec099c05071e52",
+    "bytes": 2435501,
+    "dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "CARRIER-SCALE",
+    "title": "门前两包当前比例",
+    "path": "production/03-art/tests/EP001-carrier-scale/v001/SH210-CARRIER-SCALE80-C003.png",
+    "category": "比例首帧",
+    "scene": "D",
+    "status": "用户缩小需求／候选",
+    "note": "猫耳短尾猫包近似宽高各0.8；普通行李不改，落点/容量未实测。",
+    "sha256": "99b3f146e1b37e41e74d1b8b63f7a10da0015f4bcdfacb446212a1aca92f7f81",
+    "bytes": 2072216,
+    "dimensions": [
+      1672,
+      941
+    ]
+  },
+  {
+    "id": "LUGGAGE",
+    "title": "普通行李·靛蓝砖红",
+    "path": "production/03-art/props/bags-redesign/v001/BAG-LUGGAGE-C001.png",
+    "category": "道具",
+    "scene": "A/C/D",
+    "status": "用户确认采用",
+    "note": "靛蓝帆布、砖红双提带/纵带、黄铜、本白正面角补丁、深色底。",
+    "sha256": "07b8dc153026e5d27b1b3a27a82c5c7d3e1cb1f0466cb3deaff7d78921f165a1",
+    "bytes": 2442194,
+    "dimensions": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "CARRIER",
+    "title": "猫包·猫耳短尾C002",
+    "path": "production/03-art/props/bags-redesign/v001/BAG-CARRIER-C002.png",
+    "category": "道具",
+    "scene": "A/C/D",
+    "status": "当前设计方向",
+    "note": "看包体设计；图中携带人物不是小满身份母版。门前比例另查CARRIER-SCALE。",
+    "sha256": "7c83659b218fa40f8ed903fab38aba24e7e21c1922d83c05b5e99f84ff79e586",
+    "bytes": 2729208,
+    "dimensions": [
+      1536,
+      1024
+    ]
+  }
+]

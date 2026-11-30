@@ -1,0 +1,28 @@
+{
+  "args": [
+    "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\.tools\\krita-5.3.5\\krita-x64-5.3.5\\bin\\krita.com",
+    "--nosplash",
+    "--export",
+    "--export-filename",
+    "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v001\\runtime\\krita-probe\\probe.kra",
+    "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v001\\runtime\\krita-probe\\probe.ora"
+  ],
+  "returncode": 0,
+  "kra_exists": true,
+  "files": [
+    "mimetype",
+    "maindoc.xml",
+    "documentinfo.xml",
+    "preview.png",
+    "µ£¬σæ╜σÉì/layers/layer2",
+    "µ£¬σæ╜σÉì/layers/layer2.defaultpixel",
+    "µ£¬σæ╜σÉì/layers/layer2.icc",
+    "µ£¬σæ╜σÉì/layers/layer3",
+    "µ£¬σæ╜σÉì/layers/layer3.defaultpixel",
+    "µ£¬σæ╜σÉì/layers/layer3.icc",
+    "µ£¬σæ╜σÉì/annotations/icc",
+    "mergedimage.png",
+    "µ£¬σæ╜σÉì/animation/index.xml"
+  ],
+  "maindoc": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE DOC PUBLIC '-//KDE//DTD krita 2.0//EN' 'http://www.calligra.org/DTD/krita-2.0.dtd'>\n<DOC xmlns=\"http://www.calligra.org/DTD/krita\" syntaxVersion=\"2.0\" kritaVersion=\"5.3.5\" editor=\"Krita\">\n <IMAGE height=\"360\" colorspacename=\"RGBA\" width=\"640\" description=\"\" profile=\"sRGB-elle-V2-srgbtrc.icc\" y-res=\"75\" name=\"未命名\" mime=\"application/x-kra\" x-res=\"75\">\n  <layers>\n   <layer onionskin=\"0\" nodetype=\"paintlayer\" filename=\"layer2\" colorspacename=\"RGBA\" opacity=\"255\" compositeop=\"normal\" channelflags=\"\" x=\"0\" locked=\"0\" y=\"0\" name=\"Editable marks\" uuid=\"{c01db69d-e48b-487c-820e-2249eb83b5b0}\" colorlabel=\"0\" channellockflags=\"\" visible=\"1\" intimeline=\"0\" collapsed=\"0\"/>\n   <layer onionskin=\"0\" nodetype=\"paintlayer\" filename=\"layer3\" colorspacename=\"RGBA\" opacity=\"255\" compositeop=\"normal\" channelflags=\"\" x=\"0\" locked=\"0\" y=\"0\" name=\"Paper\" uuid=\"{45c99a93-540a-4257-8e2b-6bebb7f33441}\" colorlabel=\"0\" channellockflags=\"\" visible=\"1\" intimeline=\"0\" collapsed=\"0\"/>\n  </layers>\n  <ProjectionBackgroundColor ColorData=\"AAAAAA==\"/>\n  <GlobalAssistantsColor SimpleColorData=\"176,176,176,255\"/>\n  <ColorHistory/>\n  <Palettes/>\n  <resources/>\n  <animation>\n   <framerate type=\"value\" value=\"24\"/>\n   <range from=\"0\" to=\"100\" type=\"timerange\"/>\n   <currentTime type=\"value\" value=\"0\"/>\n  </animation>\n </IMAGE>\n</DOC>\n"
+}
