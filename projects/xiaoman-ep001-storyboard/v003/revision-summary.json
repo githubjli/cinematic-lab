@@ -1,0 +1,17 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\source\\shot-contracts-v002.json",
+  "source_sha256": "3640a237ada24acfc3ee1dbd64301e64386a8368c8bf8ec8e338b77a4b5e67a3",
+  "shots": 42,
+  "planned_seconds": 188,
+  "added_seconds": 12,
+  "added_shots": [
+    "EP001_SH102A",
+    "EP001_SH102B",
+    "EP001_SH102C",
+    "EP001_SH102D"
+  ],
+  "insertion": "after SH100B before SH105, director proposal",
+  "user_requested_text": "这都什么年代了，网购比制作成衣还漂亮还便宜？",
+  "duration_locked": false,
+  "video_submissions": 0
+}
