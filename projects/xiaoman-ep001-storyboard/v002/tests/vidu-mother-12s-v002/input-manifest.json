@@ -1,0 +1,92 @@
+{
+  "selection_source": "用户2026-11-30提供C002场景与NEW-CAST-C001角色板",
+  "scene": {
+    "path": "C:\\Users\\76797\\Desktop\\chatgpt\\xiaoman-onstage\\production\\03-art\\scenes\\EP001-SC02-tailor\\v002\\SC02-MASTER-C002.png",
+    "sha256": "b26d888f7889bbd3c0f89206e832ec2fa55dc02c8a49d5adcdb8e58f38a60106",
+    "local_copy_identical": true
+  },
+  "mother": {
+    "path": "C:\\Users\\76797\\Desktop\\chatgpt\\xiaoman-onstage\\production\\03-art\\V008-art-direction\\v001\\NEW-CAST-C001.png",
+    "sha256": "c2c30825122839223ecba1a1efc95447d62a2c6fb02702fc2bb9135cae1b9e30",
+    "face_crop_px": [
+      25,
+      65,
+      377,
+      350
+    ],
+    "body_crop_px": [
+      65,
+      440,
+      335,
+      920
+    ],
+    "excluded_roles": [
+      "赵守义",
+      "韩野",
+      "陈阿姨"
+    ],
+    "transforms": "crop and scale only; source faces/costume unchanged"
+  },
+  "upload_order": [
+    {
+      "order": 1,
+      "path": "assets\\01-scene.png",
+      "sha256": "b26d888f7889bbd3c0f89206e832ec2fa55dc02c8a49d5adcdb8e58f38a60106",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "order": 2,
+      "path": "assets\\02-xiaoman.png",
+      "sha256": "ca0d8ee5dfdc4d7cd9d17f0494b62d69942d9996687efb3c7a41fb06c260c3e8",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 3,
+      "path": "assets\\03-mother.png",
+      "sha256": "8bdf89bea0f51d5e8311fca86695758739583dea7da0f466f2f7ab82b2fbc004",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 4,
+      "path": "assets\\04-fabric-held.png",
+      "sha256": "e31191e379efa454815a24745d2e4023a1d8673aa9babf794a43729577bf34a9",
+      "dimensions": [
+        765,
+        111
+      ]
+    },
+    {
+      "order": 5,
+      "path": "assets\\05-state-diagram.png",
+      "sha256": "695c0cfef878b6816f2fc49de0375d879b7a54fafbc6acc5b529a57a77796edb",
+      "dimensions": [
+        1600,
+        900
+      ]
+    },
+    {
+      "order": 6,
+      "path": "assets\\06-shot-plan.png",
+      "sha256": "b6f685508e86521fde730e6578cdbb17a2eb50592450590b01ab4ba4515b0f5c",
+      "dimensions": [
+        1600,
+        1100
+      ]
+    }
+  ],
+  "limitations": [
+    "small source floral cloth remains visible in costume crop; explicitly excluded as action prop",
+    "XM flashback full costume not approved, upper-body test only",
+    "fabric B still test schematic/text candidate",
+    "no Vidu uploads or submissions"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "character2video",
+  "model_version": "3.2",
+  "transition": "pro",
+  "duration": 12,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "with_audio": true,
+  "sample_count": 1,
+  "schedule_mode": "normal",
+  "quote_credits": 72,
+  "authorization": "用户：12秒方案开始测试；仅一条，不自动重试/换模型",
+  "voice": "generated candidate, not approved XM-A identity voice"
+}

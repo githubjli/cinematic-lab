@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\xiaoman-onstage\\production\\03-art\\scenes\\EP001-SC02-tailor\\v004\\SC02-MASTER-C004.png",
+      "sha256": "a704c4831675163eb30246832f2f42a4ef6907acb202f50b1912dcb46d0d5d61"
+    },
+    {
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v001\\references\\XM-ID.png",
+      "sha256": "43445c042c3608323c78c94ab175b61f7de57b046497234c637c4ab049452fce"
+    },
+    {
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\xiaoman-onstage\\production\\03-art\\characters\\EP001-tailor-cast\\v001\\MOTHER-FACE-v001.png",
+      "sha256": "02986f00ce3113b6df2f542e392245c23ceb01b4aab0d2d55aaed84b98d6a034"
+    },
+    {
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\xiaoman-onstage\\production\\03-art\\characters\\EP001-tailor-cast\\v001\\MOTHER-FRONT-v001.png",
+      "sha256": "5def07978e5d1fc1410ee8d31b1423b49bf13bcc105dff701795ccc6721276e1"
+    }
+  ],
+  "upload_order": [
+    {
+      "order": 1,
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v001\\assets\\01-scene.png",
+      "sha256": "a704c4831675163eb30246832f2f42a4ef6907acb202f50b1912dcb46d0d5d61",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "order": 2,
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v001\\assets\\02-xiaoman.png",
+      "sha256": "ca0d8ee5dfdc4d7cd9d17f0494b62d69942d9996687efb3c7a41fb06c260c3e8",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 3,
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v001\\assets\\03-mother.png",
+      "sha256": "728f0b62e42130714e28729b186bb159195f8500e305a2b1bfb66b94809fb63c",
+      "dimensions": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "order": 4,
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v001\\assets\\04-fabric-held.png",
+      "sha256": "ff0f232090bf609e5771daa240a3bbe7b553091ef1cabaf18a14a73bb5b9619e",
+      "dimensions": [
+        720,
+        220
+      ]
+    },
+    {
+      "order": 5,
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v001\\assets\\05-state-diagram.png",
+      "sha256": "695c0cfef878b6816f2fc49de0375d879b7a54fafbc6acc5b529a57a77796edb",
+      "dimensions": [
+        1600,
+        900
+      ]
+    },
+    {
+      "order": 6,
+      "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v002\\tests\\vidu-mother-12s-v001\\assets\\06-shot-plan.png",
+      "sha256": "b6f685508e86521fde730e6578cdbb17a2eb50592450590b01ab4ba4515b0f5c",
+      "dimensions": [
+        1600,
+        1100
+      ]
+    }
+  ],
+  "limitations": [
+    "XM upper-body wardrobe only, no approved flashback full outfit",
+    "fabric B is light test cloth defined by schematic/text, not approved art master",
+    "storyboard is schematic plan, not returned AI rough drawings",
+    "source scene large patterned bolt transferred into XM hands at initial state; prevent duplicate bolt"
+  ]
+}
