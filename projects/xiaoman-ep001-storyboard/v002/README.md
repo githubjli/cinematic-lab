@@ -40,3 +40,5 @@
 Vidu执行候选：[参考包与10–15秒生成段规范](VIDU-REFERENCE-PACK-v001.md)。包括身份/服装同卡分区、每张参考图职责、双包与布匹状态、12秒母亲反应提示词草案；尚未上传素材、创建收费主体或提交生成。
 
 12秒测试当前素材入口：[vidu-mother-12s-v002](tests/vidu-mother-12s-v002/README.md)。用户指定场景C002与NEW-CAST-C001最左列母亲；原C004包v001标HOLD保留。当前只更新本地包，仍暂停提交。
+
+场景方向后续修订：用户要求只取原C002结构，以指令重新生成电影场景。[SC02-cinematic-v001](scenes/SC02-cinematic-v001/README.md)保留两张新候选，推荐先审纯文字重建的SC02-CINEMATIC-C002；未用户定稿、未替换Vidu参考包。
