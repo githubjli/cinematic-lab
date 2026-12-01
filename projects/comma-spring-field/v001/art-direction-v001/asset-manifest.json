@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "path": "assets\\BG-SP01-DREAM-FIELD-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-e68fee70-1387-4a95-8387-aa5443868e11.png",
+    "sha256": "043a60fbe849f0c3395f492cfa0aa313d253023c701ae6cffaeaa16f9ae6772e",
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "role": "empty scenery; no character",
+    "exact_prompt": "prompts/IMAGE-1.txt",
+    "reference_order": [],
+    "tool": "built-in imagegen",
+    "model_version_and_seed": "unknown/not exposed by tool",
+    "status": "static candidate, assistant preview inspected, pending user adoption; motion not tested"
+  },
+  {
+    "id": 2,
+    "path": "assets\\CH-COMMA-SPRING-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-73e9a3c6-5076-4d1b-b0dd-7b2e05fce4d1.png",
+    "sha256": "03634db53f0a7bee5ec0e726ee8e7485bc91cb18c126a73f83fc55a7b3f197c4",
+    "size": [
+      1199,
+      1312
+    ],
+    "mode": "RGB",
+    "role": "one cat on neutral studio background; not transparent",
+    "exact_prompt": "prompts/IMAGE-2.txt",
+    "reference_order": [
+      {
+        "order": 1,
+        "path": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-ep001-storyboard\\v001\\references\\CAT.png",
+        "sha256": "31c6a7aa5de324b4087d93569fe423cd6fe2d8e62c4534ce612dd251c8c292db",
+        "role": "identity reference only"
+      }
+    ],
+    "tool": "built-in imagegen",
+    "model_version_and_seed": "unknown/not exposed by tool",
+    "status": "static candidate, assistant preview inspected, pending user adoption; motion not tested"
+  },
+  {
+    "id": 3,
+    "path": "assets\\CH-SHEEP-W01-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-446bc87f-850d-45fa-815c-d487ab506385.png",
+    "sha256": "844871b94d64444347e1b3bba631d8491b07be288fd22fa83b3b8f8014f472e7",
+    "size": [
+      1230,
+      1278
+    ],
+    "mode": "RGB",
+    "role": "one sheep on neutral studio background; not transparent",
+    "exact_prompt": "prompts/IMAGE-3.txt",
+    "reference_order": [],
+    "tool": "built-in imagegen",
+    "model_version_and_seed": "unknown/not exposed by tool",
+    "status": "static candidate, assistant preview inspected, pending user adoption; motion not tested"
+  },
+  {
+    "id": 4,
+    "path": "assets\\CH-MANTIS-M01-C001.png",
+    "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-2d4b4f3b-8609-4996-8cb1-7df0edd567c3.png",
+    "sha256": "166b8800b057ac1c8237c228d4fbb23d80ec0e3a3378a9ac035ec849b8ec7db3",
+    "size": [
+      1312,
+      1199
+    ],
+    "mode": "RGB",
+    "role": "one mantis on neutral studio background; not transparent",
+    "exact_prompt": "prompts/IMAGE-4.txt",
+    "reference_order": [],
+    "tool": "built-in imagegen",
+    "model_version_and_seed": "unknown/not exposed by tool",
+    "status": "static candidate, assistant preview inspected, pending user adoption; motion not tested"
+  }
+]
