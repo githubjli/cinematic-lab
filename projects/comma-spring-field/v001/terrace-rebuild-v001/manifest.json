@@ -1,0 +1,9 @@
+{
+  "model_version": "unknown/not exposed",
+  "file": "BG-SP-TERRACE-REBUILD-C001.png",
+  "status": "static candidate pending user review; no Vidu submission",
+  "sha256": "4359B093E9F5A51B2596667DC3BF42D86B59C25EFCD6B5C5E9F5735BBC425E32",
+  "tool": "built-in imagegen",
+  "date": "2026-12-01",
+  "image_references": []
+}
