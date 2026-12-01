@@ -1,0 +1,20 @@
+[
+  {
+    "start": 0,
+    "end": 20,
+    "text": "做动画短片不好看靠一张九宫格草图故事版我前后只用了半个小时先看成片分享我的制作流程其中用到的设计分镜草图的scale也给你整理好了点赞",
+    "method": "local Whisper-large-v3 ASR; segment-level timing only, not manual transcript"
+  },
+  {
+    "start": 20,
+    "end": 40,
+    "text": "请不吝点赞 订阅 转发 打赏支持明镜与点点栏目",
+    "method": "local Whisper-large-v3 ASR; segment-level timing only, not manual transcript"
+  },
+  {
+    "start": 40,
+    "end": 61.835,
+    "text": "短分镜设计的Skill生成一张九宫格草图故事版先确定好每个镜头的大致画面生成视频的时候就不会乱飘了你看草图故事版用来确定画面的构图基础资产保持角色和场景的一致性分镜脚本给视频连贯起来并赋予节奏三个条件相互约束就能告别盲目抽卡出片成功率稳了更多",
+    "method": "local Whisper-large-v3 ASR; segment-level timing only, not manual transcript"
+  }
+]

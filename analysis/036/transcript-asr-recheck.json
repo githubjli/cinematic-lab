@@ -1,0 +1,14 @@
+[
+  {
+    "start": 18,
+    "end": 30,
+    "text": "点赞评论scale我把它分享给你首先把你脑海里的故事用大白话写出来不用写的多专业然后交给吉蒙短剧工作室剧本dream script能帮你把故事认真地写出来",
+    "method": "local Whisper-large-v3 ASR; segment-level timing only, not manual transcript"
+  },
+  {
+    "start": 28,
+    "end": 40,
+    "text": "这本Dreamscript能帮你把故事润色好整理成完整的故事架构和分镜头脚本脚本有了顺理成章的生成基础资产把蜜罐鹦鹉的形象和场景定下来接着复制我整理的这段",
+    "method": "local Whisper-large-v3 ASR; segment-level timing only, not manual transcript"
+  }
+]

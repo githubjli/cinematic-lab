@@ -1,0 +1,13 @@
+{
+  "case_id": "036",
+  "date": "2026-12-01",
+  "source_path": "C:\\Users\\76797\\Downloads\\stodownload (30).mp4",
+  "source_sha256": "cfaf52cf80145bc857136f84f9440a0ad0432452e174f707f7d2a7e51095c498",
+  "source_bytes": 4272358,
+  "duration": 61.834853,
+  "archive_policy": "original retained at user local path; extracted media local/ignored; text analysis committed",
+  "analysis": "analysis/036/README.md",
+  "method": "knowledge/production-methods/PM-036/method-card.md",
+  "prompt_provenance": "visible fragments only; full author Skill and license unavailable",
+  "transcription": "Whisper-large-v3 local; first pass 20-40s rejected as hallucination and overlapping short chunks rechecked; not full manual listening"
+}

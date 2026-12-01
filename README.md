@@ -74,3 +74,5 @@
 2026-11-30新增[案例034：《妖怪衙门》第二集分镜与可重建流程](analysis/034/v001/README.md)，以及[PM-034：信息差、反应镜与照料动作链](knowledge/production-methods/PM-034/method-card.md)。原片及12格技巧看板保留本地；作者工具、提示词提交及实际制作顺序未知。
 
 小满分镜当前修订入口：[v002：38镜合同、反应链与道具状态](projects/xiaoman-ep001-storyboard/v002/README.md)。纸上176秒未锁定，v001保留；合同修订不代表38镜图像或动画已通过。
+
+2026-12-01新增[案例036：九宫格草图、资产与分镜脚本共同约束](analysis/036/README.md)、[PM-036参考职责方法卡](knowledge/production-methods/PM-036/method-card.md)和[草图参考职责模板](framework/templates/storyboard-reference-contract-v001.md)。保留可辨提示词片段与缺失标记；S1案例拆解，未付费复现，不将“半小时”和成功率宣传当本地证据。
