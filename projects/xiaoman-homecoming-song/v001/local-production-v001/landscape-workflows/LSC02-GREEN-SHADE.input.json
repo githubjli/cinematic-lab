@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\chatgpt-v001\\BG07-GREEN-CROPS-TREES-C001.png",
+  "source_sha256": "e10110c03cc2453775acf39e33dc8e1e05a76da5657781e29898f2a0ebb8c699",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\LSC02-GREEN-SHADE-firstframe.png",
+  "first_frame_sha256": "e10110c03cc2453775acf39e33dc8e1e05a76da5657781e29898f2a0ebb8c699",
+  "source_workflow": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\comma-spring-field\\v001\\local-production-v001\\workflows\\SP02-I2V.api.json",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021202
+}

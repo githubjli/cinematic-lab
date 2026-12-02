@@ -1,0 +1,14 @@
+{
+  "source_video": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\character-runs\\CHV02-RETURN-GREEN\\candidate.mp4",
+  "source_sha256": "83adae33806090eb2fd916e4b289fdaeacdbbb2442d4a94f7563b6acccde4818",
+  "first_frame": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV06-RETURN-GREEN-CONT-firstframe.png",
+  "first_frame_sha256": "20d17b0ede59e95a4c219c146f8f15c070f71d664dc381231e5aeceac6e87a1b",
+  "source_workflow": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\comma-spring-field\\v001\\local-production-v001\\workflows\\SP02-I2V.api.json",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021006
+}

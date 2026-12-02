@@ -1,0 +1,59 @@
+# 年轻群众角色候选 v001
+
+2026-12-02。工具：内置 image_gen；每张独立提交，参考图只承担所述风格/结构职责；`transparent_background=false`。种子、采样器等未知。全部为静态候选，尚未组合、动画或导演验收。原始候选保留。
+
+| 文件 | SHA-256 | 输入图（唯一参考） | 初步状态 |
+| --- | --- | --- | --- |
+| `CH06-YOUNG-VEST-WOMAN-C001-BRAID.png` | `03FB44B5530893ED4E8486B60E53D80A7D4C1F5A4715D051D19232297DAC0692` | `CH05-VEST-WOMAN-C002-RED-SHIRT.png` | 候选；低辫、深靛背心 |
+| `CH07-YOUNG-VEST-WOMAN-C001-BOB.png` | `13CB21ADA300A8D3ED1E7A8F0511D500AA6FBCBB983F0D4C3F2428F24BA17E58` | `CH03-VEST-WOMAN-C002-RED-SHIRT.png` | 候选；短发、灰褐背心 |
+| `CH08-YOUNG-VEST-WOMAN-C001-PONYTAIL.png` | `C1B311334F18644502C69ADB4439843B0DE4DE1FE945B51DA217A2A5244C378A` | `CH05-VEST-WOMAN-C002-RED-SHIRT.png` | 候选；高马尾、灰蓝背心 |
+| `CH09-YOUNG-VEST-MAN-C001-INDIGO.png` | `B30F1AB439FDFD4E2C9DF3BA015E1E09920058077F44F67B25B04F548A278587` | `CH02-YOUNG-MAN-C002-HEADSCARF.png` | 候选；高瘦、靛蓝背心 |
+| `CH10-YOUNG-VEST-MAN-C001-BRICK.png` | `FD5ACEE14899F1D53F61875DF568D4F9407B14E02C5AF146A660971805516855` | `CH04-VEST-MAN-C001.png` | 失败候选；脸与 CH04 太相似 |
+| `CH10-YOUNG-VEST-MAN-C002-LEAN-FACE.png` | `129100D8EE77A760FA597256B0A5F03B3B3606878DD3F82DEA76DFD73B5694E6` | `CH10-YOUNG-VEST-MAN-C001-BRICK.png` | 修订候选；瘦长脸、侧分发 |
+| `CH11-YOUNG-VEST-MAN-C001-HEADSCARF.png` | `29AAB0C1BA3DF7ACA896EA1815E9BD54B1C5E65920D5DEC8ECCE4DFDBA3E5176` | `CH02-YOUNG-MAN-C002-HEADSCARF.png` | 候选；浅蓝背心、头巾 |
+
+## 准确提交提示词
+
+### CH06-YOUNG-VEST-WOMAN-C001-BRAID.png
+
+```text
+Use case: stylized-concept. Create a NEW independent full-body casting card of ONE beautiful young ADULT woman, age about 24, for the same northern Chinese loess-village crowd in a premium cinematic 3D animated feature. She has a clearly distinct identity from the supplied older woman: narrow heart-shaped palm-sized face, gently sculpted cheeks and chin, graceful natural nose, warm expressive dark eyes, healthy sun-touched skin, a subtle contented smile, no heavy cosmetics. Black hair in one neat low side braid with a few soft flyaways. Lean graceful arms and wrists, long natural legs, adult anatomy and calm confident posture; hands visible. Wardrobe: soft muted dusty-red cotton shirt with rolled sleeves and fine breathable weave; fitted but practical dark indigo sleeveless woven vest, charcoal trousers and cloth shoes. A tiny woven edge detail only. Full body from hair to shoes on simple warm-neutral studio background, 3/4 front view. Reference image 1 (C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-homecoming-song/v001/assets/chatgpt-v001/CH05-VEST-WOMAN-C002-RED-SHIRT.png) supplies ONLY the film-animation rendering, tactile fabric, warm light and restrained palette; make a NEW YOUNG face, new slim silhouette and different hair, never reuse her facial identity or mature age. Attractive through individual character and expression, not generic glamour model. No other person, no drum, no props, no landscape, no text, no exaggerated childlike eyes, no identical face or pose.
+```
+
+### CH07-YOUNG-VEST-WOMAN-C001-BOB.png
+
+```text
+Use case: stylized-concept. A new independent full-body character card of ONE attractive young ADULT Chinese woman, age about 27, from a contemporary Loess Plateau village crowd, in the same cinematic sculpted 3D animated-film world as reference image 1. Give her a distinct appearance: short chin-length dark bob tucked behind one ear, long narrow oval palm-sized face, fine high cheekbones, subtle straight brows, slightly longer nose, light sun freckles, slim soft forearms, tall graceful but believable working-adult proportions. Her expression is quietly joyful and proud, a relaxed natural smile with bright eyes, not a uniform grin. Outfit: soft muted terracotta-red cotton shirt with visible relaxed woven texture and rolled sleeves; olive-charcoal sleeveless practical fabric vest with modest fastening, indigo straight trousers, dark cloth shoes. No belt sash, no scarf, no instruments. Different pose from the reference: weight on one leg, right hand lightly over vest seam, left hand relaxed at side; both hands visible. Plain warm-neutral studio backdrop; entire figure including hair and shoes; one person only. Reference image 1 (C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-homecoming-song/v001/assets/chatgpt-v001/CH03-VEST-WOMAN-C002-RED-SHIRT.png) is STYLE AND MATERIAL ONLY, not a face, hairstyle, body, pose or costume to copy. Distinct from the low-braid young woman and short-haired older woman. Film-level nuanced skin, cloth, light; no heavy makeup, no childlike big eyes, no fashion advertising, no extra people, no props or scenery, no text.
+```
+
+### CH08-YOUNG-VEST-WOMAN-C001-PONYTAIL.png
+
+```text
+Use case: stylized-concept. New independent full-body casting card of ONE attractive young ADULT woman age 25 from a contemporary northern Chinese loess village, designed as a distinct crowd member in a premium cinematic sculpted 3D animated feature. Make her clearly different from existing braid and bob characters: tall and lean with long natural legs, high black ponytail tied with a simple dark cord, slightly angular narrow face with small pointed chin, straight defined brows, strong but fine nose bridge, sun-kissed skin, warm lively dark eyes and a bright restrained smile that suggests joy and energy. Her face is small relative to her adult body, her visible forearms slim and soft, not muscular; hands normal and visible. Different active but contained stance: one foot slightly forward, one hand gently resting on the vest lower edge, other relaxed, as if ready to join a performance. Soft muted cinnabar-red cotton shirt with sleeves rolled; faded slate-blue sleeveless simple woven vest (not indigo, not olive), charcoal straight trousers and worn cloth shoes. Natural breathable textile, subtle stitches and creases; beautiful human character rather than a fashion model. Full figure including ponytail and shoes, simple warm-neutral studio background. Reference image 1 (C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-homecoming-song/v001/assets/chatgpt-v001/CH05-VEST-WOMAN-C002-RED-SHIRT.png) is ONLY for coherent warm animation lighting, tactile fabric and rendering quality; do not copy that woman's age, face, hairstyle, body, olive vest or pose. No other person, no props, no scene, no drum, no text, no baby-like large eyes, no identical cast face.
+```
+
+### CH09-YOUNG-VEST-MAN-C001-INDIGO.png
+
+```text
+Use case: stylized-concept. Create a NEW independent full-body casting card of ONE handsome young ADULT man, age about 25, a northern Chinese Loess Plateau village crowd member in a premium cinematic sculpted 3D animated feature. Tall and long-legged, slender athletic physique with naturally firm but not bulky forearms; long narrow face, small defined chin, high cheekbones, straight nose, slightly arched brows, expressive warm eyes and a restrained confident smile. Thick short black hair brushed forward, no hat or headcloth. Soft off-white woven cotton shirt with rolled sleeves under a fitted faded deep-indigo sleeveless cotton vest; dark earth-brown loose trousers and practical cloth shoes. No red sash. Distinct gentle standing pose: shoulders relaxed, one hand loosely by his side, the other lightly touching the vest hem; all fingers normal and visible. Complete hair-to-shoes 3/4-front figure on a plain warm-neutral studio background, ONE person only. Reference image 1 (C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-homecoming-song/v001/assets/chatgpt-v001/CH02-YOUNG-MAN-C002-HEADSCARF.png) supplies only common film-animation shading, soft textile and lighting; do not copy his face, headscarf, stance, sash or costume. He must be clearly distinct from the prior tall headscarf man. Charming adult face with subtle asymmetry, not a fashion model or childish cartoon. No other people, drums, sticks, scenery or text.
+```
+
+### CH10-YOUNG-VEST-MAN-C001-BRICK.png
+
+```text
+Use case: stylized-concept. New independent ONE-person full-body casting card of an attractive young ADULT Chinese man age 28 from a contemporary Loess Plateau village crowd in a cinematic 3D animated feature. Different identity and physique from the tall lean reference man: medium height, compact broad shoulders, strong flexible build, broad rectangular face, shorter chin, friendly thick brows, slightly wider nose, short textured black hair, subtle uneven smile that looks relaxed and genuinely pleased. Expressive adult eyes and healthy sun-touched complexion, not generic model beauty. Wardrobe: a faded soft warm brick-red woven cotton shirt with sleeves rolled, dark umber sleeveless working vest with simple stitching and pockets, loose deep slate trousers, practical cloth shoes. No red sash, no headscarf. One hand loosely in a trouser pocket and the other hanging relaxed, hands anatomically believable; complete figure from hair to shoes on a simple warm-neutral studio background. Reference image 1 (C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-homecoming-song/v001/assets/chatgpt-v001/CH04-VEST-MAN-C001.png) is only for shared feature-animation materials, warm light and rural clothing quality; do not copy his older age, face, stocky body, reddish vest, stance or hairstyle. Make this younger man visibly distinct. One person only; no drums, props, village, text, baby-face, superhero musculature, glossy fashion finish.
+```
+
+### CH10-YOUNG-VEST-MAN-C002-LEAN-FACE.png
+
+```text
+Edit this ONE full-body young male crowd character while preserving his warm brick-red shirt, dark brown sleeveless vest, indigo trousers, shoes, medium athletic adult body, relaxed hand-in-pocket pose, neutral studio background and cinematic 3D animation finish. His face is currently too similar to an older square-faced man in the cast. Give THIS young man a clearly different identity: longer narrow diamond-shaped face, sharper yet natural cheekbones, more slender jaw and chin, slightly arched fine brows, longer straight nose, lighter sun freckles, subtly wavy medium-length hair swept sideways rather than a short crop, relaxed half-smile with a hint of curiosity. Keep him about 27, adult and appealing, not childlike; do not change clothing colors, body, hands, pose or background. Only one person, full figure in frame, no props, no text.
+```
+
+### CH11-YOUNG-VEST-MAN-C001-HEADSCARF.png
+
+```text
+Use case: stylized-concept. NEW independent full-body casting card of ONE handsome young ADULT Chinese man, age 29, in a contemporary northern Loess Plateau village crowd, cinematic 3D animated feature style. He is distinctly different from the provided tall headscarf man: medium-tall wiry dancer's build, narrow oval face with a long lean jaw, thinner straight eyebrows, slightly prominent nose bridge, very short dark hair at sides, warm brown eyes, subtle lively closed-mouth smile and sun-warmed skin. One small soft white cotton 羊肚子手巾 wrapped around the forehead with short realistic cloth tails lying backward, not horns, bunny ears or oversized turban. Faded slate-blue sleeveless woven vest over a soft warm cream shirt with rolled sleeves; deep brown loose trousers and practical cloth shoes. A slim rust-red woven strip at one pocket only, no big sash. Forearms firm yet slim, hands visibly relaxed, one hand lightly at his side, the other touching his vest pocket; slight forward-ready step, complete full body from scarf to shoes on a simple warm-neutral studio background. Reference image 1 (C:/Users/76797/Desktop/chatgpt/cinematic-lab/projects/xiaoman-homecoming-song/v001/assets/chatgpt-v001/CH02-YOUNG-MAN-C002-HEADSCARF.png) gives ONLY filmic animation material and correct soft cloth headwrap construction; deliberately change facial identity, height, vest outfit, pose and expression. Beautiful character through individualized adult features, not a generic model. No other people, no drum or sticks, no landscape, no text.
+```
+
+后续：并排核对脸型、发型、身高、服装与现有小满角色，确认选角后再定义各人的鼓队职责和持物状态。

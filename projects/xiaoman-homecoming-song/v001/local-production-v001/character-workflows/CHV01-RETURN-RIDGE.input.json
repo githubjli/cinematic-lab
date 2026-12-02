@@ -1,0 +1,15 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\chatgpt-v001\\KF-STORY01-RETURN-RIDGE-C001.png",
+  "source_sha256": "5445ffc52d49efed244bfbd4fbd5c674a620c09832b5ec0e48db2756a9c9b728",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV01-RETURN-RIDGE-firstframe.png",
+  "source_workflow": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\comma-spring-field\\v001\\local-production-v001\\workflows\\SP02-I2V.api.json",
+  "source_workflow_sha256": "3e9e86679fba19f352e5972a9472470de8ccd2914b85598a963b19df1dbebfc8",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021001,
+  "generated_audio": "environment only; final MV music replaces it"
+}

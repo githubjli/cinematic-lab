@@ -1,0 +1,14 @@
+{
+  "source_video": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\character-runs\\CHV05-HANDOFF\\candidate.mp4",
+  "source_sha256": "699114d3f38522ac6ae514762bf8386bdfed42ea51922360f4b6e359ae372a54",
+  "first_frame": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV07-HANDOFF-CONT-firstframe.png",
+  "first_frame_sha256": "f36d910e2f1231ad4a369405ca574afbfacc53a5b423cd127c7b269a9cf74986",
+  "source_workflow": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\comma-spring-field\\v001\\local-production-v001\\workflows\\SP02-I2V.api.json",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021007
+}

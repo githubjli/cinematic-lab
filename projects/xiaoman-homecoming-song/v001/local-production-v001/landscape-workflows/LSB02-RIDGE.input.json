@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\landscape-runs\\LS02-RIDGE\\candidate.mp4",
+  "source_type": "prior clip near-end frame continuation",
+  "source_sha256": "3bd8e821400790bf5505c6ec50577515caca1c7cfe55286012ed376fb59bef66",
+  "actual_first_frame": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\LSB02-RIDGE-firstframe.png",
+  "first_frame_sha256": "0f734d6cfbf4355a2b3f4595b0466442f34c3aaa29fa92a780919618de7e4155",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021102
+}

@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\chatgpt-v001\\BG01-YELLOW-RIVER-C001.png",
+  "source_sha256": "ea91fd369106c472834c2e58a96e2aabc74be7941e789e2a82456e89f1ea8de5",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\LSC01-RIVER-LOW-firstframe.png",
+  "first_frame_sha256": "ea91fd369106c472834c2e58a96e2aabc74be7941e789e2a82456e89f1ea8de5",
+  "source_workflow": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\comma-spring-field\\v001\\local-production-v001\\workflows\\SP02-I2V.api.json",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021201
+}

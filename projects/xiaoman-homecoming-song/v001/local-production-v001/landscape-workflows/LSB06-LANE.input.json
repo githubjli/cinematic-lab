@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\landscape-runs\\LS06-LANE\\candidate.mp4",
+  "source_type": "prior clip near-end frame continuation",
+  "source_sha256": "25595d55ca4bfc8b174632ca734a713ca976409a94e668c1c700b96d9b423a58",
+  "actual_first_frame": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\LSB06-LANE-firstframe.png",
+  "first_frame_sha256": "9e9366e7cb29d2c9db7d1b21b0c182de119021eace3296b7629ec3f3b7ced4bc",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021106
+}

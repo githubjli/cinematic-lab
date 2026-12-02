@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\chatgpt-v001\\BG06-SORGHUM-CORN-FIELD-C001.png",
+  "source_type": "original scene master; previous clip had hallucinated flying debris",
+  "source_sha256": "3d7bf5150d195852fae4ebc56d273287ef8d98a4c4e9afce0aff6a32803e0a7a",
+  "actual_first_frame": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\LSB03-FIELD-firstframe.png",
+  "first_frame_sha256": "3d7bf5150d195852fae4ebc56d273287ef8d98a4c4e9afce0aff6a32803e0a7a",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12021103
+}
