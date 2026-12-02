@@ -1,11 +1,14 @@
 from pathlib import Path
 import json
 import subprocess
+import sys
 from PIL import Image, ImageDraw
 
 here = Path(__file__).resolve().parent
-out = here.parent / "outputs/full-mv-v001"
-video = out / "听见鼓响就回家-MV-全曲预审-v001.mp4"
+version = sys.argv[1] if len(sys.argv) > 1 else "v001"
+assert version in {"v001", "v002"}
+out = here.parent / f"outputs/full-mv-{version}"
+video = out / f"听见鼓响就回家-MV-全曲预审-{version}.mp4"
 ff = Path("C:/Users/76797/Desktop/chatgpt/aivideo/tools/avatar/Wan2GP/ffmpeg_bins")
 probe = json.loads(subprocess.check_output([str(ff / "ffprobe.exe"), "-v", "error",
     "-show_streams", "-show_format", "-of", "json", str(video)]))

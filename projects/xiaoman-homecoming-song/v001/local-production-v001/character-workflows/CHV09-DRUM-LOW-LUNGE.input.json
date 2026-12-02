@@ -1,0 +1,18 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\style-rebuild-v002\\CHV09-DRUM-LOW-LUNGE-C001.png",
+  "source_sha256": "52108be3f55a89a757c418ab4f954eb111c92f098c736752aff18e9263ca9bc2",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV09-DRUM-LOW-LUNGE-firstframe.png",
+  "runtime_input_sha256": "52108be3f55a89a757c418ab4f954eb111c92f098c736752aff18e9263ca9bc2",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12020211,
+  "action_reference": [
+    "C:/Users/76797/Downloads/stodownload (35).mp4",
+    "C:/Users/76797/Downloads/stodownload (34).mp4"
+  ],
+  "reference_role": "observed choreography, not directly provided to I2V model"
+}

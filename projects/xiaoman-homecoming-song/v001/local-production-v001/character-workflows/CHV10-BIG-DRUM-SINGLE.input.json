@@ -1,0 +1,20 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\style-rebuild-v002\\KF-BIG-DRUM-SINGLE-C001.png",
+  "source_sha256": "a6035b4df01b69469a1a02453a592c82b920132c15121579a233cd0689b49faa",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV10-BIG-DRUM-SINGLE-firstframe.png",
+  "runtime_input_sha256": "a6035b4df01b69469a1a02453a592c82b920132c15121579a233cd0689b49faa",
+  "source_workflow": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\character-workflows\\CHV08-DRUM-TWO-SHOT.api.json",
+  "source_workflow_sha256": "1b9df72e6cab7c8b0244e6762e0e6f0e9386632acfd312748f5ed1a0ce557f29",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12020212,
+  "reference_videos": [
+    "C:/Users/76797/Downloads/179621453210469768.mp4",
+    "C:/Users/76797/Downloads/stodownload (37).mp4"
+  ],
+  "reference_role": "analyzed for drum scale and one-person strike; not supplied as model video input"
+}
