@@ -1,0 +1,13 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\music-sync-v003\\KF-ELDER-RED-CLOTH-C001.png",
+  "source_sha256": "d68d3a4c147b50bfc949d358562836c464c245dbf600266e1f6d3bb5fcd35dc6",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV11-ELDER-RED-CLOTH-firstframe.png",
+  "runtime_input_sha256": "d68d3a4c147b50bfc949d358562836c464c245dbf600266e1f6d3bb5fcd35dc6",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12020311
+}

@@ -1,0 +1,13 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\music-sync-v003\\KF-ELDER-MUD-SHOES-C001.png",
+  "source_sha256": "d59345a6cdc227289b0f434df294a4c60249179743b2752e28984597be2e82a1",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV12-ELDER-MUD-SHOES-firstframe.png",
+  "runtime_input_sha256": "d59345a6cdc227289b0f434df294a4c60249179743b2752e28984597be2e82a1",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12020312
+}

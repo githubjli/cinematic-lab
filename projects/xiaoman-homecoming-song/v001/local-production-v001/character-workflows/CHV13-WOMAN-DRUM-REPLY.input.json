@@ -1,0 +1,13 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\character-runs\\CHV07-HANDOFF-CONT\\candidate.mp4",
+  "source_sha256": "68ff7de39aee27e3f2360e9d88878c15bae0651abc1bdeb5fcd89d045b5f3bf5",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV13-WOMAN-DRUM-REPLY-firstframe.png",
+  "runtime_input_sha256": "b0aa4adc09b2c2452ae3997391983d52689affc1b3a0f280e362fb7958deeede",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12020313
+}

@@ -6,9 +6,9 @@ from PIL import Image, ImageDraw
 
 here = Path(__file__).resolve().parent
 version = sys.argv[1] if len(sys.argv) > 1 else "v001"
-assert version in {"v001", "v002"}
+assert version in {"v001", "v002", "v003"}
 out = here.parent / f"outputs/full-mv-{version}"
-video = out / f"听见鼓响就回家-MV-全曲预审-{version}.mp4"
+video = out / ("听见鼓响就回家-MV-声画重剪预审-v003.mp4" if version == "v003" else f"听见鼓响就回家-MV-全曲预审-{version}.mp4")
 ff = Path("C:/Users/76797/Desktop/chatgpt/aivideo/tools/avatar/Wan2GP/ffmpeg_bins")
 probe = json.loads(subprocess.check_output([str(ff / "ffprobe.exe"), "-v", "error",
     "-show_streams", "-show_format", "-of", "json", str(video)]))
