@@ -1,0 +1,15 @@
+{
+  "source": "C:\\Users\\76797\\.codex\\generated_images\\01a13399-2465-7b82-8bd9-47667f588eb3\\exec-68408c26-47e2-4554-aedc-bf2fdfef3da7.png",
+  "source_sha256": "362aea96fd18c628373424e759df879d1146c7a424abcb6d29841de14e4fc5e4",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV15-WOMAN-SING-GREEN-firstframe.png",
+  "runtime_input_sha256": "e7413b04578202973b13144f327757bfe2dd4866081f10bcf2b3a777a494e1fa",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12020515,
+  "audio_conditioning": false,
+  "lip_sync_status": "unverified visual singing candidate"
+}

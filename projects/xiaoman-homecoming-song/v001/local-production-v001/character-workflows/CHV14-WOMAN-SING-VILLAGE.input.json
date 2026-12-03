@@ -1,0 +1,15 @@
+{
+  "source": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\assets\\singing-closeups-v005\\KF-WOMAN-VILLAGE-CLOSE-C002.png",
+  "source_sha256": "678384954c468fb0b23844aa904821f7aa7ca32bdd9d43fdd007dea1e620d9e6",
+  "runtime_input": "C:\\Users\\76797\\Desktop\\chatgpt\\cinematic-lab\\projects\\xiaoman-homecoming-song\\v001\\local-production-v001\\runtime\\input\\CHV14-WOMAN-SING-VILLAGE-firstframe.png",
+  "runtime_input_sha256": "5f25115be713d1684a6c4fd2d16501a6059b077ad88f24c45f6a37c453f29152",
+  "model": "MiniMax H3 FL2VA pruned int8",
+  "width": 1024,
+  "height": 576,
+  "frames": 124,
+  "fps": 24,
+  "steps": 20,
+  "seed": 12020514,
+  "audio_conditioning": false,
+  "lip_sync_status": "unverified visual singing candidate"
+}
